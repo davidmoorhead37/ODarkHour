@@ -1,0 +1,40 @@
+name: Deploy to SiteGround
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+env:
+  SG_HOST: gvam1315.siteground.biz
+  SG_PORT: 18765
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up SSH key
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "${{ secrets.SITEGROUND_SSH_KEY }}" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -p "$SG_PORT" "$SG_HOST" >> ~/.ssh/known_hosts
+
+      - name: Sync assets (images, audio, video)
+        run: |
+          RSYNC_SSH="ssh -i ~/.ssh/deploy_key -p $SG_PORT"
+          rsync -avz -e "$RSYNC_SSH" site/images/ "${{ secrets.SITEGROUND_USER }}@$SG_HOST:${{ secrets.SITEGROUND_WP_PATH }}/wp-content/uploads/odarkhour/images/"
+          rsync -avz -e "$RSYNC_SSH" site/audio/  "${{ secrets.SITEGROUND_USER }}@$SG_HOST:${{ secrets.SITEGROUND_WP_PATH }}/wp-content/uploads/odarkhour/audio/"
+          rsync -avz -e "$RSYNC_SSH" site/video/  "${{ secrets.SITEGROUND_USER }}@$SG_HOST:${{ secrets.SITEGROUND_WP_PATH }}/wp-content/uploads/odarkhour/video/"
+
+      - name: Stage page-content fragments
+        run: |
+          scp -P "$SG_PORT" -i ~/.ssh/deploy_key site/wp-fragments/*.html site/wp-fragments/manifest.json site/deploy.php "${{ secrets.SITEGROUND_USER }}@$SG_HOST:/tmp/"
+
+      - name: Run WP content deploy (wp eval-file)
+        run: |
+          ssh -i ~/.ssh/deploy_key -p "$SG_PORT" "${{ secrets.SITEGROUND_USER }}@$SG_HOST" \
+            "wp eval-file /tmp/deploy.php --path=${{ secrets.SITEGROUND_WP_PATH }}"
