@@ -1,0 +1,180 @@
+<!-- wp:html -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{--bg:#0b0b0a;--panel:#141311;--text:#ece8e1;--muted:#9b958c;--line:rgba(236,232,225,.14);--accent:#7d8a93;--blue:#4f8fdb;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Work Sans',sans-serif;}
+  h1,h2,h3{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0;font-weight:600;}
+  a{color:var(--text);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  .kicker{font-family:'Oswald',sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--muted);}
+  .has-dropdown{position:relative;}
+  .dropdown{position:absolute;top:100%;left:0;min-width:230px;background:var(--panel);border:1px solid var(--line);padding:8px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .15s ease,transform .15s ease,visibility .15s;z-index:30;}
+  .has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  .dropdown a{display:block;padding:9px 11px;font-size:13px;border-radius:2px;}
+  .dropdown a:hover{background:rgba(255,255,255,.06);}
+  .dropdown .sub{padding-left:22px;font-size:12px;color:var(--muted);}
+  .card{background:var(--panel);border:1px solid var(--line);}
+  .tag{border:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.08em;}
+  .nav-list{display:flex;gap:17px;list-style:none;margin:0;padding:0;font-size:11.5px;letter-spacing:.05em;align-items:center;white-space:nowrap;}
+  .nav-list .current{color:var(--accent);}
+  .badge-img{display:block;border-radius:50%;}
+  .script p{font-size:16.5px;line-height:2;color:#ded8cb;margin:0 0 18px;}
+  .step{display:grid;grid-template-columns:64px 1fr;gap:20px;margin:20px 0;padding:24px 26px;border:1px solid var(--line);background:rgba(79,143,219,.06);}
+  .step .n{font-family:'Oswald',sans-serif;font-weight:700;font-size:30px;color:var(--blue);line-height:1;}
+  .pager{display:flex;gap:16px;flex-wrap:wrap;}
+  .pager > a,.pager > div{flex:1 1 300px;}
+  @media (max-width:1100px){.nav-list{display:none;}}
+</style>
+
+
+<div>
+  <div style="background:#141311;border-bottom:1px solid var(--line);padding:8px 0;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;font-size:12px;letter-spacing:.12em;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+      <span>FREE ACCESS. NO SUBSCRIPTIONS. NO MERCH DROPS.</span>
+      <span>WEST VIRGINIA FACILITY — SUMMER 2027</span>
+    </div>
+  </div>
+
+  <header style="display:flex;align-items:center;justify-content:space-between;padding:16px 32px;max-width:1280px;margin:0 auto;gap:18px;flex-wrap:wrap;">
+    <a href="/" style="display:flex;align-items:center;gap:12px;">
+      <img class="badge-img" src="/wp-content/uploads/odarkhour/images/cruc-man-final.png" alt="O'Dark Hour emblem" style="width:46px;height:46px;object-fit:cover;">
+      <span style="font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.12em;">O'DARK HOUR</span>
+    </a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="/">HOME</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/about/">ABOUT ▾</a>
+          <div class="dropdown">
+            <a href="/team/">Team</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/team/">TEAM ▾</a>
+          <div class="dropdown">
+            <a href="/team-lt/">LT — Founder &amp; Chief Trainer</a>
+            <a href="/team-dr-jamie-williams/">Dr. Jamie Williams</a>
+            <a href="/team-td/">TD — Chief Trainer, Security &amp; Tactics</a>
+            <a href="/team-pk/">PK — Senior Trainer</a>
+            <a href="/team-shanks/">Shanks — Senior Trainer</a>
+            <a href="/team-b/">B. — Chief Trainer, Yoga &amp; Running</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/warfighter/">WARFIGHTER ▾</a>
+          <div class="dropdown">
+            <a href="/warfighter/#january">January 2026 — Everyone Has An Angel</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/peacemaker/">PEACEMAKER ▾</a>
+          <div class="dropdown">
+            <a href="/peacemaker/#november">November 2026 — No Armor Nor Sword</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/crucible-protocol/">CRUCIBLE PROTOCOL ▾</a>
+          <div class="dropdown">
+            <a href="/crucible-protocol/#explained">Crucible Protocol Explained</a>
+            <a href="/crucible-protocol/#blink-factor">Blink Factor Explained</a>
+            <a href="/crucible-protocol/#binaural-beats">Binaural Beats Explained</a>
+            <a href="/crucible-protocol/#instantiation">Instantiation Platform Activities</a>
+            <a class="sub" href="/screening-room-build/">Screening Room Activity</a>
+            <a class="sub" href="/induction-relaxation/">Induction Relaxation Activity</a>
+            <a class="sub" href="/extraction-awaken/">Extraction Awaken Activity</a>
+            <a class="sub" href="/grip-strength/">Grip Strength Activity</a>
+            <a class="sub" href="/crucible-protocol/#instantiation">Crucible &amp; Blink Fusion Activity</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/partners/">PARTNERS ▾</a>
+          <div class="dropdown">
+            <a href="/partners/#eagle-globe-axle">Eagle, Globe &amp; Axle</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/read-watch/">READ &amp; WATCH ▾</a>
+          <div class="dropdown">
+            <a href="/read-watch/#books">Intro Book Links</a>
+            <a href="/read-watch/#watch">Intro Watch Links</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/links/">LINKS ▾</a>
+          <div class="dropdown">
+            <a href="/links/#intro">Intro</a>
+            <a href="/links/#january">January</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section style="padding:56px 32px 0;max-width:760px;margin:0 auto;border-top:1px solid var(--line);">
+    <a href="/crucible-protocol/#instantiation" style="font-size:12px;letter-spacing:.1em;color:var(--muted);">← INSTANTIATION PLATFORM ACTIVITIES</a>
+    <div style="margin-top:22px;">
+      <div class="kicker">Activity 03 of 05 — Stage C</div>
+      <h1 style="font-size:46px;margin-top:14px;">Extraction Awaken Activity</h1>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;">
+        <span class="tag" style="padding:7px 13px;">~3 MIN</span>
+        <span class="tag" style="padding:7px 13px;">HEADPHONES RECOMMENDED</span>
+        <span class="tag" style="padding:7px 13px;">BINAURAL BEATS EMBEDDED</span>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:34px;padding:26px 28px;">
+      <div class="kicker">Before You Begin</div>
+      <p style="color:var(--muted);font-size:14px;line-height:1.75;margin-top:12px;">This is the return. Use it from inside your screening room, built in the <a href="/screening-room-build/" style="text-decoration:underline;">Screening Room Build Activity</a>, to come back to waking awareness energized rather than groggy — charged rather than depleted.</p>
+    </div>
+  </section>
+
+  <section class="script" style="padding:50px 32px 20px;max-width:760px;margin:0 auto;">
+    <p>Take a deep cleansing breath in through your nose. As you exhale, feel a glowing, crisp, energetic blue light rippling around your feet and up into your ankles.</p>
+
+    <div class="step">
+      <div class="n">01</div>
+      <p style="margin:0;font-size:15px;line-height:1.8;color:var(--text);">Imagine taking a step along the path, away from your screening room and back to your waking life. Inhale deeply again and move the light up through your calves and thighs, letting it intensify and glow as you do. Exhale.</p>
+    </div>
+    <div class="step">
+      <div class="n">02</div>
+      <p style="margin:0;font-size:15px;line-height:1.8;color:var(--text);">Allow the blue light to glow even brighter, charging your muscles and nervous system. Imagine electricity from outside your body mingling with the air as you breathe it in — circulating through you as it intensifies again and moves through to activate your hips, stomach, and chest as you take another step. Your entire body up to your neck comes alive with vibrant, charged, and electrifying energy.</p>
+    </div>
+    <div class="step">
+      <div class="n">03</div>
+      <p style="margin:0;font-size:15px;line-height:1.8;color:var(--text);">Breathe in once more, bringing the swirling energy of the blue light up through your neck, face, and to the top of your head, feeling it glow as it empowers you.</p>
+    </div>
+    <div class="step">
+      <div class="n">04</div>
+      <p style="margin:0;font-size:15px;line-height:1.8;color:var(--text);">Awake state. Now open your eyes.</p>
+    </div>
+
+    <p style="margin-top:28px;">Take a moment to come fully into the here and now. Have a sip of water and take in your surroundings. Breathe normally and take a few moments to review your mind and body experiences over the course of the activity.</p>
+    <p style="color:var(--muted);">Were you able to experience something extracorporeal? Did the visualization and breath work create a sense of drawing calm and peace followed by energy and strength from outside of yourself, into your physical awareness? If so, excellent. If not, don't worry — it will become easier and more pronounced with every practice session.</p>
+  </section>
+
+  <section style="padding:30px 32px 70px;max-width:760px;margin:0 auto;">
+    <div class="pager">
+      <a href="/screening-room-build/" class="card" style="display:block;padding:24px 26px;">
+        <div class="kicker">← Previous — 02 of 05</div>
+        <h3 style="font-size:18px;margin-top:10px;">Screening Room Build Activity</h3>
+      </a>
+      <a href="/grip-strength/" class="card" style="display:block;padding:24px 26px;text-align:right;">
+        <div class="kicker">Next — 04 of 05 →</div>
+        <h3 style="font-size:18px;margin-top:10px;">Grip Strength Activity</h3>
+      </a>
+    </div>
+  </section>
+
+  <section style="padding:10px 32px 30px;max-width:1280px;margin:0 auto;">
+    <p style="font-size:12px;color:var(--muted);line-height:1.6;border-top:1px solid var(--line);padding-top:24px;margin:0;">Important note: we are not religious or spiritual counselors, medical doctors, mental-health professionals, or life coaches. If you are facing challenges in those areas, please seek a qualified professional.</p>
+  </section>
+
+  <footer style="padding:40px 32px 60px;max-width:1280px;margin:0 auto;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end;">
+    <div>
+      <div style="font-family:'Oswald',sans-serif;font-size:22px;letter-spacing:.1em;">LET'S GET TO WORK.</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:8px;">— The O'Dark Hour Team</div>
+    </div>
+    <div style="color:var(--muted);font-size:12px;">© O'Dark Hour. Updated monthly.</div>
+  </footer>
+</div>
+<!-- /wp:html -->

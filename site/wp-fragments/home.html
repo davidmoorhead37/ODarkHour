@@ -1,0 +1,199 @@
+<!-- wp:html -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{--bg:#0b0b0a;--panel:#141311;--text:#ece8e1;--muted:#9b958c;--line:rgba(236,232,225,.14);--accent:#7d8a93;--gold:#cf9a46;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Work Sans',sans-serif;}
+  h1,h2,h3{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0;font-weight:600;}
+  a{color:var(--text);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  .kicker{font-family:'Oswald',sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--muted);}
+  .has-dropdown{position:relative;}
+  .dropdown{position:absolute;top:100%;left:0;min-width:230px;background:var(--panel);border:1px solid var(--line);padding:8px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .15s ease,transform .15s ease,visibility .15s;z-index:30;}
+  .has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  .dropdown a{display:block;padding:9px 11px;font-size:13px;border-radius:2px;}
+  .dropdown a:hover{background:rgba(255,255,255,.06);}
+  .dropdown .sub{padding-left:22px;font-size:12px;color:var(--muted);}
+  .card{background:var(--panel);border:1px solid var(--line);}
+  .tag{border:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.08em;}
+  .nav-list{display:flex;gap:17px;list-style:none;margin:0;padding:0;font-size:11.5px;letter-spacing:.05em;align-items:center;white-space:nowrap;}
+  .badge-img{display:block;border-radius:50%;}
+  @media (max-width:1100px){.nav-list{display:none;}}
+  @media (max-width:900px){.hero-head{font-size:46px !important;}.grid3{grid-template-columns:1fr !important;}}
+</style>
+
+
+<div>
+  <div style="background:#141311;border-bottom:1px solid var(--line);padding:8px 0;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;font-size:12px;letter-spacing:.12em;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+      <span>FREE ACCESS. NO SUBSCRIPTIONS. NO MERCH DROPS.</span>
+      <span>WEST VIRGINIA FACILITY — SUMMER 2027</span>
+    </div>
+  </div>
+
+  <header style="display:flex;align-items:center;justify-content:space-between;padding:16px 32px;max-width:1280px;margin:0 auto;gap:18px;flex-wrap:wrap;">
+    <a href="/" style="display:flex;align-items:center;gap:12px;">
+      <img class="badge-img" src="/wp-content/uploads/odarkhour/images/cruc-man-final.png" alt="O'Dark Hour emblem" style="width:46px;height:46px;object-fit:cover;">
+      <span style="font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.12em;">O'DARK HOUR</span>
+    </a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="/">HOME</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/about/">ABOUT ▾</a>
+          <div class="dropdown">
+            <a href="/team/">Team</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/team/">TEAM ▾</a>
+          <div class="dropdown">
+            <a href="/team-lt/">LT — Founder &amp; Chief Trainer</a>
+            <a href="/team-dr-jamie-williams/">Dr. Jamie Williams</a>
+            <a href="/team-td/">TD — Chief Trainer, Security &amp; Tactics</a>
+            <a href="/team-pk/">PK — Senior Trainer</a>
+            <a href="/team-shanks/">Shanks — Senior Trainer</a>
+            <a href="/team-b/">B. — Chief Trainer, Yoga &amp; Running</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/warfighter/">WARFIGHTER ▾</a>
+          <div class="dropdown">
+            <a href="/warfighter/#january">January 2026 — Everyone Has An Angel</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/peacemaker/">PEACEMAKER ▾</a>
+          <div class="dropdown">
+            <a href="/peacemaker/#november">November 2026 — No Armor Nor Sword</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/crucible-protocol/">CRUCIBLE PROTOCOL ▾</a>
+          <div class="dropdown">
+            <a href="/crucible-protocol/#explained">Crucible Protocol Explained</a>
+            <a href="/crucible-protocol/#blink-factor">Blink Factor Explained</a>
+            <a href="/crucible-protocol/#binaural-beats">Binaural Beats Explained</a>
+            <a href="/crucible-protocol/#instantiation">Instantiation Platform Activities</a>
+            <a class="sub" href="/screening-room-build/">Screening Room Activity</a>
+            <a class="sub" href="/induction-relaxation/">Induction Relaxation Activity</a>
+            <a class="sub" href="/extraction-awaken/">Extraction Awaken Activity</a>
+            <a class="sub" href="/grip-strength/">Grip Strength Activity</a>
+            <a class="sub" href="/crucible-protocol/#instantiation">Crucible &amp; Blink Fusion Activity</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/partners/">PARTNERS ▾</a>
+          <div class="dropdown">
+            <a href="/partners/#eagle-globe-axle">Eagle, Globe &amp; Axle</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/read-watch/">READ &amp; WATCH ▾</a>
+          <div class="dropdown">
+            <a href="/read-watch/#books">Intro Book Links</a>
+            <a href="/read-watch/#watch">Intro Watch Links</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/links/">LINKS ▾</a>
+          <div class="dropdown">
+            <a href="/links/#intro">Intro</a>
+            <a href="/links/#january">January</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="top" style="position:relative;padding:74px 32px 100px;max-width:1280px;margin:40px auto 0;overflow:hidden;border-top:1px solid var(--line);text-align:center;">
+    <video autoplay loop muted playsinline poster="/wp-content/uploads/odarkhour/images/gold.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%;opacity:.22;pointer-events:none;">
+      <source src="/wp-content/uploads/odarkhour/video/odh-knight.mp4" type="video/mp4">
+    </video>
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,10,.55) 0%,rgba(11,11,10,.92) 78%,#0b0b0a 100%);pointer-events:none;"></div>
+    <div style="position:relative;">
+      <img src="/wp-content/uploads/odarkhour/images/cruc-man-final.png" alt="O'Dark Hour emblem" style="width:150px;height:150px;border-radius:50%;object-fit:cover;margin:0 auto 26px;display:block;box-shadow:0 0 0 1px var(--line),0 30px 70px rgba(0,0,0,.6);">
+      <div class="kicker">O'DARK THIRTY MINUS THIRTY</div>
+      <h1 class="hero-head" style="font-size:62px;line-height:1.08;margin-top:16px;max-width:820px;margin-left:auto;margin-right:auto;">WELCOME TO O'DARK HOUR.</h1>
+      <p style="max-width:680px;margin:26px auto 0;font-family:'Oswald',sans-serif;font-weight:400;font-style:italic;font-size:19px;line-height:1.55;color:#d8d2c6;text-transform:none;letter-spacing:0;">
+        "May the paths you find journey you beyond comfort, and the ordeals you face enlighten you as to your true self. Allow the crucibles you endure to forge you into a force beyond your imagination and let the ferocity you develop be balanced with peace as you fare along your way."
+      </p>
+      <div class="kicker" style="margin-top:10px;">— Anonymous</div>
+      <div style="display:flex;gap:16px;margin-top:38px;flex-wrap:wrap;justify-content:center;">
+        <a href="/crucible-protocol/" style="background:var(--accent);color:#0b0b0a;padding:16px 28px;font-size:14px;letter-spacing:.1em;font-weight:600;">ENTER THE CRUCIBLE PROTOCOL</a>
+        <a href="/about/#intro" style="border:1px solid var(--line);padding:16px 28px;font-size:14px;letter-spacing:.1em;">READ THE BRIEFING</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 32px 60px;max-width:1280px;margin:0 auto;">
+    <div class="card" style="padding:36px 40px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between;">
+      <div style="max-width:640px;">
+        <h3 style="font-size:22px;">FREE. NO STRINGS.</h3>
+        <p style="color:var(--muted);font-size:15px;line-height:1.7;margin-top:10px;">No subscriptions. No sponsors. No merch drops. Everything is free, updated monthly. In late 2027 we open a West Virginia facility for bespoke solo training weekends — scholarships available by application.</p>
+      </div>
+      <a href="/about/#intro" style="border:1px solid var(--accent);color:var(--accent);padding:14px 24px;font-size:13px;letter-spacing:.1em;white-space:nowrap;">READ MORE</a>
+    </div>
+  </section>
+
+  <section style="padding:0 32px 70px;max-width:1280px;margin:0 auto;">
+    <div class="kicker" style="text-align:center;">Three Fronts, One Discipline</div>
+    <div class="grid3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px;">
+      <div id="warfighter" class="card" style="overflow:hidden;">
+        <img src="/wp-content/uploads/odarkhour/images/everyone-has-an-angel.png" alt="Warfighter — Everyone Has An Angel" style="width:100%;height:220px;object-fit:cover;display:block;border-bottom:1px solid var(--line);">
+        <div style="padding:26px;">
+          <div class="kicker">January 2026</div>
+          <h3 style="font-size:19px;margin-top:10px;">WARFIGHTER</h3>
+          <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px;">"Everyone has an angel, a guardian who watches over us... YOU HAVE ALL THE WEAPONS YOU NEED. NOW FIGHT!"</p>
+          <a href="/warfighter/" style="display:inline-block;margin-top:14px;font-size:12px;letter-spacing:.1em;border-bottom:1px solid var(--line);padding-bottom:2px;">READ THE PARABLE →</a>
+        </div>
+      </div>
+      <div id="peacemaker" class="card" style="overflow:hidden;">
+        <img src="/wp-content/uploads/odarkhour/images/no-armor-nor-sword.png" alt="Peacemaker — No Armor Nor Sword" style="width:100%;height:220px;object-fit:cover;display:block;border-bottom:1px solid var(--line);">
+        <div style="padding:26px;">
+          <div class="kicker">November 2026</div>
+          <h3 style="font-size:19px;margin-top:10px;">PEACEMAKER</h3>
+          <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px;">"I have no Armour; I make Benevolence my Armour... I have no Sword; I make Absence of Self and No Mind my Sword."</p>
+          <a href="/peacemaker/" style="display:inline-block;margin-top:14px;font-size:12px;letter-spacing:.1em;border-bottom:1px solid var(--line);padding-bottom:2px;">READ THE CREED →</a>
+        </div>
+      </div>
+      <div id="crucible-card" class="card" style="overflow:hidden;">
+        <img src="/wp-content/uploads/odarkhour/images/gold.jpg" alt="Crucible Protocol" style="width:100%;height:220px;object-fit:cover;display:block;border-bottom:1px solid var(--line);object-position:center 20%;">
+        <div style="padding:26px;">
+          <div class="kicker">The Core</div>
+          <h3 style="font-size:19px;margin-top:10px;">CRUCIBLE PROTOCOL</h3>
+          <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px;">Visualization, breathwork, NLP, and a physical cue — fused into the BLINK FACTOR, the inflection point where body, mind, and extracorporeal capacity fuse.</p>
+          <a href="/crucible-protocol/" style="display:inline-block;margin-top:14px;font-size:12px;letter-spacing:.1em;border-bottom:1px solid var(--line);padding-bottom:2px;">EXPLORE THE PROTOCOL →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 32px 80px;max-width:1280px;margin:0 auto;">
+    <div class="card" style="padding:0;overflow:hidden;display:flex;flex-wrap:wrap;">
+      <img src="/wp-content/uploads/odarkhour/images/lt-intro-card.png" alt="LT — Founder, Chief Trainer, Lead Curator" style="flex:1 1 360px;width:100%;max-height:320px;object-fit:cover;display:block;">
+      <div style="flex:1 1 360px;padding:40px;">
+        <div class="kicker">O'Dark Hour Team</div>
+        <h3 style="font-size:26px;margin-top:12px;">Meet The Team.</h3>
+        <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:14px;">Every month we introduce one member of the O'Dark Hour Team. January: "LT" — Founder, Chief Trainer, and Lead Curator.</p>
+        <a href="/about/#team" style="display:inline-block;margin-top:18px;font-size:12px;letter-spacing:.1em;border-bottom:1px solid var(--line);padding-bottom:2px;">MEET THE TEAM →</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 32px 30px;max-width:1280px;margin:0 auto;">
+    <p style="font-size:12px;color:var(--muted);line-height:1.6;margin:0;">Have a look at our <a href="/partners/" style="border-bottom:1px solid var(--line);">Partners</a> page — organizations we know, trust, and personally participate with. Nothing here is sponsored. For curated reading and viewing, see <a href="/read-watch/" style="border-bottom:1px solid var(--line);">Read &amp; Watch</a>, and for everything else, <a href="/links/" style="border-bottom:1px solid var(--line);">Links</a>.</p>
+  </section>
+
+  <section style="padding:10px 32px 30px;max-width:1280px;margin:0 auto;">
+    <p style="font-size:12px;color:var(--muted);line-height:1.6;border-top:1px solid var(--line);padding-top:24px;margin:0;">Important note: we are not religious or spiritual counselors, medical doctors, mental-health professionals, or life coaches. If you are facing challenges in those areas, please seek a qualified professional.</p>
+  </section>
+
+  <footer style="padding:40px 32px 60px;max-width:1280px;margin:0 auto;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end;">
+    <div>
+      <div style="font-family:'Oswald',sans-serif;font-size:22px;letter-spacing:.1em;">LET'S GET TO WORK.</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:8px;">— The O'Dark Hour Team</div>
+    </div>
+    <div style="color:var(--muted);font-size:12px;">© O'Dark Hour. Updated monthly.</div>
+  </footer>
+</div>
+<!-- /wp:html -->

@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>O'Dark Hour — Grip Strength Activity</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{--bg:#0b0b0a;--panel:#141311;--text:#ece8e1;--muted:#9b958c;--line:rgba(236,232,225,.14);--accent:#7d8a93;--blue:#4f8fdb;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Work Sans',sans-serif;}
+  h1,h2,h3{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0;font-weight:600;}
+  a{color:var(--text);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  .kicker{font-family:'Oswald',sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--muted);}
+  .has-dropdown{position:relative;}
+  .dropdown{position:absolute;top:100%;left:0;min-width:230px;background:var(--panel);border:1px solid var(--line);padding:8px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .15s ease,transform .15s ease,visibility .15s;z-index:30;}
+  .has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  .dropdown a{display:block;padding:9px 11px;font-size:13px;border-radius:2px;}
+  .dropdown a:hover{background:rgba(255,255,255,.06);}
+  .dropdown .sub{padding-left:22px;font-size:12px;color:var(--muted);}
+  .card{background:var(--panel);border:1px solid var(--line);}
+  .tag{border:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.08em;}
+  .nav-list{display:flex;gap:17px;list-style:none;margin:0;padding:0;font-size:11.5px;letter-spacing:.05em;align-items:center;white-space:nowrap;}
+  .badge-img{display:block;border-radius:50%;}
+  .script p{font-size:16.5px;line-height:2;color:#ded8cb;margin:0 0 18px;}
+  .count{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0;}
+  .count span{font-family:'Oswald',sans-serif;font-weight:700;font-size:14px;color:var(--accent);border:1px solid var(--line);padding:8px 14px;}
+  .cue{margin:30px 0;padding:28px 30px;border:1px solid var(--accent);background:rgba(125,138,147,.07);}
+  .step{display:grid;grid-template-columns:56px 1fr;gap:18px;margin:16px 0;padding:22px 24px;border:1px solid var(--line);background:rgba(79,143,219,.06);}
+  .step .n{font-family:'Oswald',sans-serif;font-weight:700;font-size:26px;color:var(--blue);line-height:1;}
+  .stage{margin-top:64px;padding-top:36px;border-top:1px solid var(--line);}
+  .stage .stagekicker{font-size:11px;letter-spacing:.2em;color:var(--blue);text-transform:uppercase;font-family:'Oswald',sans-serif;font-weight:600;}
+  .facts{border:1px solid var(--line);padding:30px 32px;margin:24px 0;}
+  .facts ul{margin:14px 0 0;padding-left:20px;}
+  .facts li{font-size:14px;line-height:1.8;color:var(--muted);margin-bottom:6px;}
+  .rate{margin:24px 0;padding:22px 26px;border:1px dashed var(--line);text-align:center;}
+  .pager{display:flex;gap:16px;flex-wrap:wrap;}
+  .pager > a,.pager > div{flex:1 1 300px;}
+  @media (max-width:1100px){.nav-list{display:none;}}
+</style>
+</helmet>
+<div>
+  <div style="background:#141311;border-bottom:1px solid var(--line);padding:8px 0;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;font-size:12px;letter-spacing:.12em;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+      <span>FREE ACCESS. NO SUBSCRIPTIONS. NO MERCH DROPS.</span>
+      <span>WEST VIRGINIA FACILITY — SUMMER 2027</span>
+    </div>
+  </div>
+
+  <header style="display:flex;align-items:center;justify-content:space-between;padding:16px 32px;max-width:1280px;margin:0 auto;gap:18px;flex-wrap:wrap;">
+    <a href="Main.dc.html" style="display:flex;align-items:center;gap:12px;">
+      <img class="badge-img" src="/_blob/716a2de9553dd66c0404a180968c1fcd" alt="O'Dark Hour emblem" style="width:46px;height:46px;object-fit:cover;">
+      <span style="font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.12em;">O'DARK HOUR</span>
+    </a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="Main.dc.html">HOME</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="About.dc.html">ABOUT ▾</a>
+          <div class="dropdown">
+            <a href="Team.dc.html">Team</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Team.dc.html">TEAM ▾</a>
+          <div class="dropdown">
+            <a href="TeamLT.dc.html">LT — Founder &amp; Chief Trainer</a>
+            <a href="TeamDrJW.dc.html">Dr. Jamie Williams</a>
+            <a href="TeamTD.dc.html">TD — Chief Trainer, Security &amp; Tactics</a>
+            <a href="TeamPK.dc.html">PK — Senior Trainer</a>
+            <a href="TeamShanks.dc.html">Shanks — Senior Trainer</a>
+            <a href="TeamB.dc.html">B. — Chief Trainer, Yoga &amp; Running</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Warfighter.dc.html">WARFIGHTER ▾</a>
+          <div class="dropdown">
+            <a href="Warfighter.dc.html#january">January 2026 — Everyone Has An Angel</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Peacemaker.dc.html">PEACEMAKER ▾</a>
+          <div class="dropdown">
+            <a href="Peacemaker.dc.html#november">November 2026 — No Armor Nor Sword</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="CrucibleProtocol.dc.html">CRUCIBLE PROTOCOL ▾</a>
+          <div class="dropdown">
+            <a href="CrucibleProtocol.dc.html#explained">Crucible Protocol Explained</a>
+            <a href="CrucibleProtocol.dc.html#blink-factor">Blink Factor Explained</a>
+            <a href="CrucibleProtocol.dc.html#binaural-beats">Binaural Beats Explained</a>
+            <a href="CrucibleProtocol.dc.html#instantiation">Instantiation Platform Activities</a>
+            <a class="sub" href="ScreeningRoomBuild.dc.html">Screening Room Activity</a>
+            <a class="sub" href="InductionRelaxation.dc.html">Induction Relaxation Activity</a>
+            <a class="sub" href="ExtractionAwaken.dc.html">Extraction Awaken Activity</a>
+            <a class="sub" href="GripStrength.dc.html">Grip Strength Activity</a>
+            <a class="sub" href="CrucibleProtocol.dc.html#instantiation">Crucible &amp; Blink Fusion Activity</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Partners.dc.html">PARTNERS ▾</a>
+          <div class="dropdown">
+            <a href="Partners.dc.html#eagle-globe-axle">Eagle, Globe &amp; Axle</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="ReadAndWatch.dc.html">READ &amp; WATCH ▾</a>
+          <div class="dropdown">
+            <a href="ReadAndWatch.dc.html#books">Intro Book Links</a>
+            <a href="ReadAndWatch.dc.html#watch">Intro Watch Links</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Links.dc.html">LINKS ▾</a>
+          <div class="dropdown">
+            <a href="Links.dc.html#intro">Intro</a>
+            <a href="Links.dc.html#january">January</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section style="padding:56px 32px 0;max-width:760px;margin:0 auto;border-top:1px solid var(--line);">
+    <a href="CrucibleProtocol.dc.html#instantiation" style="font-size:12px;letter-spacing:.1em;color:var(--muted);">← INSTANTIATION PLATFORM ACTIVITIES</a>
+    <div style="margin-top:22px;">
+      <div class="kicker">Activity 04 of 05 — Stages D–J</div>
+      <h1 style="font-size:46px;margin-top:14px;">Grip Strength Activity</h1>
+      <p style="color:var(--muted);font-size:15px;margin-top:10px;">Breath + Visualization + Grip Strength Fusion — Understanding The Hand</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;">
+        <span class="tag" style="padding:7px 13px;">~15 MIN</span>
+        <span class="tag" style="padding:7px 13px;">HEADPHONES RECOMMENDED</span>
+        <span class="tag" style="padding:7px 13px;">BINAURAL BEATS EMBEDDED</span>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:34px;padding:26px 28px;">
+      <div class="kicker">Before You Begin</div>
+      <p style="color:var(--muted);font-size:14px;line-height:1.75;margin-top:12px;">Complete the <a href="InductionRelaxation.dc.html" style="text-decoration:underline;">Induction Relaxation</a> and <a href="ScreeningRoomBuild.dc.html" style="text-decoration:underline;">Screening Room Build</a> activities first — this activity re-enters the screening room and strongbox you've already built, then fuses it with box breathing and a progressive grip test. This is also where the BLINK FACTOR cue is introduced for the first time.</p>
+    </div>
+  </section>
+
+  <section class="script" style="padding:10px 32px 20px;max-width:760px;margin:0 auto;">
+
+    <div class="stage">
+      <div class="stagekicker">Stage D — Enter Your Screening Room</div>
+      <div class="card" style="padding:20px 22px;margin:16px 0 22px;">
+        <div class="kicker" style="margin-bottom:12px;">▶ GRIP STRENGTH ACTIVITY STAGE D–G AUDIO</div>
+        <audio controls style="width:100%;" src="/_blob/b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5"></audio>
+      </div>
+      <p>Find a quiet place to sit or lie down where you will not be disturbed. Assume a comfortable body position that mitigates tension and close your eyes.</p>
+      <p>Visualize yourself appearing at the point where your daily life meets your mind's trail to the lobby just outside your screening room.</p>
+      <p>Begin walking the path to the lobby outside the door to your screening room.</p>
+      <p>Stand in front of your Vault or Strongbox. Open the lid.</p>
+      <p>Take your emotions and mood, your thoughts and beliefs, and place them all in the box. They can only serve to dilute or distract you, and you will not need them in the screening room.</p>
+      <p>Place them in the box now. Close the lid. Apply the locking mechanism.</p>
+      <p>Now open the door to your screening room as only you know how. Close and lock it behind you.</p>
+      <p>Walk to your viewing chair, couch, bed, or grassy hill, and assume a comfortable position.</p>
+      <p>Tilt your head just slightly up and back and say "Screen" as you sink into your relaxed posture and your screen comes to life with peaceful scenes, shapes, colors, or motions playing across it to a gentle background of music, waves, wind, forest sounds — whatever you find helps you relax and settle in.</p>
+    </div>
+
+    <div class="stage">
+      <div class="stagekicker">Stage E — Foundational Breath</div>
+      <p style="margin-top:16px;">It is time to breathe using Box (Tactical) Breathing to a four-count.</p>
+      <div class="count">
+        <span>INHALE · 4</span><span>HOLD · 4</span><span>EXHALE · 4</span><span>HOLD · 4</span>
+      </div>
+      <p style="color:var(--muted);font-size:14px;line-height:1.8;">Inhale slowly through the nose for a count of 4 (fill the lungs fully but without strain). Hold the breath for a count of 4 (keep the body relaxed; do not tense the throat or chest). Exhale slowly through the nose or mouth for a count of 4 (empty the lungs completely but gently). Hold empty for a count of 4 (again, stay relaxed).</p>
+      <p>Let's repeat the cycle:</p>
+      <p style="color:var(--muted);font-size:14px;line-height:1.8;">Breathe in, and two, and three, and four. And exhale steadily, and two and three and four. And inhale again, through your nose, and three and four. And out, steady and controlled, and three and four.</p>
+      <p>Breathe diaphragmatically: the belly rises on the inhale and falls on the exhale.</p>
+    </div>
+
+    <div class="stage">
+      <div class="stagekicker">Stage F — Integration: Breath + Visualization</div>
+      <p style="margin-top:16px;">Take your dominant hand and make a fist. Squeeze it as tightly as you can and hold it for 4 seconds.</p>
+      <div class="rate">
+        <div class="kicker">Note The Number</div>
+        <p style="color:var(--muted);font-size:14px;margin-top:8px;">How hard were you able to squeeze? Give it a number — was it a 6? A 10? Remember it.</p>
+      </div>
+      <p>Now return to the four-count breath — inhale 4, hold 4, exhale 4, hold empty 4 — and now it is time to breathe normally while you visualize.</p>
+      <p>Have the lights dim while a study of the human hand plays on your screen. This is a movie of your dominant hand. The camera angle changes and revolves around your hand as you admire it on the screen.</p>
+      <p>Your hand is one of the most extraordinary biomechanical and sensory marvels in existence — simultaneously capable of crushing force and microscopic precision, of power and delicacy, of communication and creation. Few structures in nature match its combination of strength, flexibility, sensitivity, and versatility.</p>
+
+      <div class="facts">
+        <div class="kicker">The Wonder Of Your Hand</div>
+        <ul>
+          <li>27 bones — roughly a quarter of all the bones in the human body: 8 carpals in the wrist, 5 metacarpals forming the palm, 14 phalanges in the fingers and thumb. Connected by dozens of joints, stabilized by over 100 ligaments and tendons, and controlled by more than 30 muscles.</li>
+          <li>The fingers themselves contain no muscles — they're moved by remote control via long tendons from the forearm, plus smaller intrinsic muscles within the hand itself.</li>
+          <li>The thumb is controlled by nine dedicated muscles and can oppose all four fingers — enabling the precision grip (fingertip-to-thumb, for fine manipulation) and the power grip (palm and fingers, for force). No other primate matches this combination of a long, strong thumb with short, straight fingers.</li>
+          <li>The palm holds about 17,000 touch receptors and free nerve endings — fingertips are even more densely packed, among the most sensitive surfaces on the entire body.</li>
+          <li>Roughly a quarter of the brain's motor cortex is devoted to controlling the hands, with a disproportionate share of the sensory cortex dedicated to them too.</li>
+          <li>A single trained finger can support the entire body weight, as rock climbers demonstrate. The hand performs roughly 25 million flexion-extension cycles over a lifetime.</li>
+          <li>Aristotle called the hand "the instrument of instruments." Surgeons, engineers, and roboticists still struggle to replicate even a fraction of its capabilities.</li>
+        </ul>
+      </div>
+
+      <p>Admire and marvel at the wonder of your hand as you view it on the screen, rotating around it and taking it in from every angle.</p>
+    </div>
+
+    <div class="stage">
+      <div class="stagekicker">Stage G — Reset</div>
+      <p style="margin-top:16px;">Now it is time to reset. Take a deep cleansing breath in through your nose. As you exhale, feel a glowing, crisp, energetic blue light rippling around your feet and up into your ankles.</p>
+      <div class="step"><div class="n">01</div><p style="margin:0;font-size:15px;line-height:1.8;color:var(--text);">Inhale deeply again and move the light up through your calves and thighs.</p></div>
+      <div class="step"><div class="n">02</div><p style="margin:0;font-size:15px;line-height:1.8;color:var(--text);">Exhale. Allow the blue light to move through and activate your hips, stomach, and chest.</p></div>
+      <div class="step"><div class="n">03</div><p style="margin:0;font-size:15px;line-height:1.8;color:var(--text);">Breathe in once more, bringing the swirling energy of the blue light up through your neck, face, and to the top of your head, feeling it energize and empower you.</p></div>
+      <p>Open your eyes. Do you have a better appreciation for the miracle at the end of your arm? Hopefully so.</p>
+      <p>Stay in your comfortable place where you cannot be disturbed. Take a sip of water. Stretch. We are now going to re-enter your screening room, more quickly this time, and continue the activity with a few new empowering elements.</p>
+      <div class="tag" style="display:inline-block;padding:7px 13px;">▶ GET READY TO START THE STAGE H–J AUDIO — BINAURAL BEATS + GUIDED VISUALIZATION</div>
+    </div>
+
+    <div class="stage">
+      <div class="stagekicker">Stage H — Grip Strength + Breath / Bio Energy + Visualization Integration</div>
+      <div class="card" style="padding:20px 22px;margin:16px 0 22px;">
+        <div class="kicker" style="margin-bottom:12px;">▶ GRIP STRENGTH ACTIVITY STAGE H–J AUDIO</div>
+        <audio controls style="width:100%;" src="/_blob/c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6"></audio>
+      </div>
+
+      <div class="card" style="overflow:hidden;margin-bottom:22px;">
+        <video autoplay loop muted playsinline poster="/_blob/be79e9cd4ef246fac04067742999e385" style="display:block;width:100%;max-height:460px;object-fit:cover;">
+          <source src="/_blob/037f678e7508a2c4fde641371d6605fd" type="video/mp4">
+        </video>
+      </div>
+
+      <p>Sit back. Take a deep cleansing breath. Exhale.</p>
+      <p>Once again, start your tactical box breathing to a four-count — inhale 4, hold 4, exhale 4, hold empty 4 — twice through. Then breathe normally while you visualize, diaphragmatically.</p>
+      <p>Envision yourself at your trail head and make rapid pace to your screening room door. No reason to use your strongbox this time — we're within the same exercise, and your unnecessary thoughts and emotions are still there. Simply open the door, lock it behind you, take a seat in front of your screen, and say "screen" while tilting your head up, ever so slightly.</p>
+      <p>Allow gentle images and music to play as you sink deeper into a state of tranquility and repose, breathing and visualizing that familiar soft white relaxing light coursing through your body as you shift to box breathing.</p>
+      <p style="color:var(--muted);font-size:14px;line-height:1.8;">Breathe in, and two, and three, and four. And exhale steadily, and two and three and four. And inhale again, through your nose, and three and four. And out, steady and controlled, and three and four. Breathe diaphragmatically: the belly rises on the inhale and falls on the exhale.</p>
+      <p>Continue your four-count breathing but change your focus to your energy activation. Starting at the crown of your head, energize your body by replacing the soft gentle white light with the cascading flow and increasing intensity of the blue empowering light. With every inhale, increase the intensity of the blue light and quicken its circulating pace.</p>
+      <p>Continue this breathing and blue light energy circulation pattern unconsciously, and shift your awareness to your dominant hand.</p>
+      <p>Take your dominant hand and make a fist. Squeeze it as tightly as you can and hold it for 4 seconds, mapping it to the rate at which you are breathing.</p>
+      <div class="rate">
+        <div class="kicker">Note The Number</div>
+        <p style="color:var(--muted);font-size:14px;margin-top:8px;">How hard were you able to squeeze? Give it a number — was it a 6? A 10?</p>
+      </div>
+      <p>Now return to the four-count breath — inhale 4, hold 4, exhale 4, hold empty 4 — and visualize your breath pacing with the circulating, intense, and energizing blue light, filling your chest and permeating your entire body.</p>
+      <p>Exhale slowly through your nose for another four-count. Breathe in again — four-count. Fully experience the intense and electrifying blue light energy charging your nervous and muscular systems.</p>
+      <p>This time, visualize blocking all channels of the light's circulation with the exception of your dominant arm. Send that glowing blue light down the arm and into your hand — and squeeze your hand. Do not release the squeeze.</p>
+      <p>Breathe in again. Deeply through your nose. Four-count. Send the light down your arm and squeeze your hand harder.</p>
+      <p>And one final time: big, steady, deep nasal breath in — four-count. Light glowing blue in your chest, focused only on a path down your arm, into your palm and fingers… and squeeeeeeeeze! Don't release the hand. Keep it clutched, maintaining a steady and hard pressure.</p>
+      <p>Do it once more. Breathe in — one, two, three, four — glowing, blue, intense light, brighter with each hold count — one, two, three, four… and exhale, send it — send the blue-light-driven, glowing, intensifying energy — and squeeze even tighter. Twice as tight. Three times. Keep squeezing, like you were literally crushing granite or marble with your grip.</p>
+      <div class="rate">
+        <div class="kicker">Note The Number</div>
+        <p style="color:var(--muted);font-size:14px;margin-top:8px;">Is it harder than the test squeeze? How much so — twice? Three times? Five times? Was it a twenty? Perhaps even a thirty?</p>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="stagekicker">Stage I — Grip Strength + Breath / Bio Energy + Visualization + Cues Integration</div>
+      <p style="margin-top:16px;">Relax your hand. Again, focus on the space between your thoughts. Feel peace and calm. Be supple and flowing like water.</p>
+      <p>Repeat the visualization exercise, starting with a 3D encircling and admiration of your hand. Repeat the four-count breathing, the energy visualization, and squeezing exercise.</p>
+      <p style="color:var(--muted);font-size:14px;line-height:1.8;">Inhale 4, hold 4, exhale 4, hold empty 4. Visualize your breath mapped and pacing with the circulating and piercing blue light, filling your chest and permeating your entire body. Exhale slowly for another four-count. Breathe in again, deeply and diaphragmatically — in, and two, and three, and four; and exhale steadily, and two and three and four.</p>
+      <p>With each breath see and feel that energizing and electrified blue light permeating and empowering literally the vibrating electrons that make up the atoms supporting the molecules that serve as the underlying structure to every blood cell, every nerve and muscle fiber. Glowing warm and intense. Pulsing.</p>
+      <p>Visualize blocking all channels of the light's circulation with the exception of your dominant arm. Send the blue light down the arm and into your hand — and squeeze your hand. Do not release the squeeze.</p>
+      <p>Breathe in again. Deeply through your nose. Four-count — two and three and four. Send the light down your arm and squeeze your hand harder.</p>
+      <p>Once more: in and two and three and four… squeeze… next time, as you approach the hardest you can possibly go — breathe once more and send that blue light as though it is backed up energy about to explode or overflow, and send it down the only path available to it, down your arm and into your hand, and squeeze just one bit tighter —</p>
+
+      <div class="cue">
+        <div class="kicker" style="color:var(--accent);">Create Your Cue — The Blink Factor</div>
+        <p style="color:var(--text);font-size:15px;line-height:1.8;margin-top:12px;">…and say the word <em>"Blink"</em> while blinking twice, fast. Do it now. Squeeze one last full-effort time, empowered by your drawing in and channeling of intense blue light, and say <em>"Blink"</em> while blinking twice.</p>
+        <p style="color:var(--muted);font-size:14px;line-height:1.8;margin-top:14px;">Squeeeeeeeeze! Now relax.</p>
+      </div>
+
+      <p>Take a deep cleansing breath. Turn off your projector and screen. Let the lights come up. Walk to the door and open it. Close and lock it behind you.</p>
+      <p>Take whatever you wish to recover from your Vault. Close the lid. Walk down your path back to your daily life.</p>
+      <p>Breathe deeply with every step, allowing the energetic blue light to circulate up through your feet and ankles, into your knees and thighs, and up into your hips. Now rising into the trunk of your body, energizing you and increasing your vibrancy as it travels up your neck and into your face, to the top of your head, flowing out, cascading down around your entire body.</p>
+      <p style="color:var(--text);font-weight:500;">You are now in a strong, vibrant, highly focused, and enhanced state of awareness.</p>
+      <p>Open your eyes, feeling yourself imbued with optimized strength and vitality. Take a moment to come fully into the here and now. Have a sip of water and take in your surroundings.</p>
+    </div>
+
+    <div class="stage">
+      <div class="stagekicker">Stage J — The Final Test</div>
+      <p style="margin-top:16px;">Squeeze your fist. Keep it closed. Do four Box Breaths.</p>
+      <p>Blink twice and say "Blink" internally (no sound) while sending your breath to your fist. Squeeze it tighter. Release.</p>
+      <p>Faster now, doing only one breath — in and then out, sending it to your hand. Now skip the two physical blinks. Just say "Blink" internally. Squeeze. Relax.</p>
+      <div class="rate">
+        <div class="kicker">The Test</div>
+        <p style="color:var(--muted);font-size:14px;margin-top:8px;">How much harder was that than the first test?</p>
+      </div>
+      <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:28px;">These techniques will be incorporated throughout the program to activate strength, stamina, and vitality, along with exercises of various levels of difficulty. Some, like the above, will be easy but will create a baseline platform and negotiated cooperation between your body, mind, and extracorporeal capabilities. Others will be quite arduous and challenging.</p>
+      <p style="color:var(--text);font-weight:500;font-size:19px;margin-top:10px;">Welcome to the CRUCIBLE PROTOCOL and the BLINK FACTOR.</p>
+    </div>
+
+  </section>
+
+  <section style="padding:30px 32px 10px;max-width:760px;margin:0 auto;">
+    <div class="pager">
+      <a href="ExtractionAwaken.dc.html" class="card" style="display:block;padding:24px 26px;">
+        <div class="kicker">← Previous — 03 of 05</div>
+        <h3 style="font-size:18px;margin-top:10px;">Extraction Awaken Activity</h3>
+      </a>
+      <div class="card" style="padding:24px 26px;text-align:right;opacity:.6;">
+        <div class="kicker">Next — 05 of 05</div>
+        <h3 style="font-size:18px;margin-top:10px;">Crucible &amp; Blink Fusion Activity</h3>
+        <span class="tag" style="display:inline-block;margin-top:10px;padding:4px 9px;">COMING SOON</span>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:10px 32px 30px;max-width:1280px;margin:0 auto;">
+    <p style="font-size:12px;color:var(--muted);line-height:1.6;border-top:1px solid var(--line);padding-top:24px;margin:0;">Important note: we are not religious or spiritual counselors, medical doctors, mental-health professionals, or life coaches. If you are facing challenges in those areas, please seek a qualified professional.</p>
+  </section>
+
+  <footer style="padding:40px 32px 60px;max-width:1280px;margin:0 auto;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end;">
+    <div>
+      <div style="font-family:'Oswald',sans-serif;font-size:22px;letter-spacing:.1em;">LET'S GET TO WORK.</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:8px;">— The O'Dark Hour Team</div>
+    </div>
+    <div style="color:var(--muted);font-size:12px;">© O'Dark Hour. Updated monthly.</div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":9600}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O'Dark Hour — Coming Soon</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{--bg:#000000;--panel:#141311;--text:#ece8e1;--muted:#9b958c;--line:rgba(236,232,225,.14);--accent:#7d8a93;--gold:#cf9a46;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Work Sans',sans-serif;}
+  h1,h2,h3{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0;font-weight:600;}
+  .kicker{font-family:'Oswald',sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--muted);}
+</style>
+
+</head>
+<body>
+<div>
+  <div style="background:#141311;border-bottom:1px solid var(--line);padding:8px 0;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;font-size:12px;letter-spacing:.12em;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+      <span>FREE ACCESS. NO SUBSCRIPTIONS. NO MERCH DROPS.</span>
+      <span>WEST VIRGINIA FACILITY — SUMMER 2027</span>
+    </div>
+  </div>
+
+  <section style="position:relative;min-height:calc(100vh - 37px);overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;">
+    <video id="hero-video" autoplay muted playsinline poster="images/gold.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center center;background:var(--bg);-webkit-mask-image:radial-gradient(ellipse 72% 72% at center, #000 85%, transparent 100%);mask-image:radial-gradient(ellipse 72% 72% at center, #000 85%, transparent 100%);">
+      <source src="video/odh-knight.mp4" type="video/mp4">
+    </video>
+
+    <div style="position:relative;z-index:2;">
+      <div class="kicker" style="font-size:13px;color:var(--text);text-shadow:0 2px 14px rgba(0,0,0,.8);">O'DARK HOUR</div>
+    </div>
+
+    <div id="coming-soon-msg" style="position:absolute;inset:0;z-index:3;display:flex;align-items:center;justify-content:center;background:rgba(11,11,10,.72);opacity:0;pointer-events:none;transition:opacity 1.6s ease;">
+      <div>
+        <div class="kicker" style="color:var(--gold);">O'DARK HOUR</div>
+        <h1 style="font-size:clamp(40px,7vw,78px);line-height:1.05;margin-top:18px;color:#fff;">COMING SOON</h1>
+        <div class="kicker" style="margin-top:18px;font-size:16px;letter-spacing:.35em;color:var(--text);">JANUARY 2027</div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="padding:24px 32px;max-width:1280px;margin:0 auto;text-align:center;">
+    <div style="color:var(--muted);font-size:12px;">© O'Dark Hour.</div>
+  </footer>
+</div>
+<script>
+(function(){
+  var v = document.getElementById('hero-video');
+  var msg = document.getElementById('coming-soon-msg');
+  if (!v || !msg) return;
+  v.addEventListener('ended', function(){
+    msg.style.opacity = '1';
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O'Dark Hour — Team</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{--bg:#0b0b0a;--panel:#141311;--text:#ece8e1;--muted:#9b958c;--line:rgba(236,232,225,.14);--accent:#7d8a93;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Work Sans',sans-serif;}
+  h1,h2,h3{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0;font-weight:600;}
+  a{color:var(--text);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  .kicker{font-family:'Oswald',sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--muted);}
+  .has-dropdown{position:relative;}
+  .dropdown{position:absolute;top:100%;left:0;min-width:230px;background:var(--panel);border:1px solid var(--line);padding:8px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .15s ease,transform .15s ease,visibility .15s;z-index:30;}
+  .has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  .dropdown a{display:block;padding:9px 11px;font-size:13px;border-radius:2px;}
+  .dropdown a:hover{background:rgba(255,255,255,.06);}
+  .dropdown .sub{padding-left:22px;font-size:12px;color:var(--muted);}
+  .card{background:var(--panel);border:1px solid var(--line);}
+  .tag{border:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.08em;}
+  .nav-list{display:flex;gap:17px;list-style:none;margin:0;padding:0;font-size:11.5px;letter-spacing:.05em;align-items:center;white-space:nowrap;}
+  .nav-list .current{color:var(--accent);}
+  .badge-img{display:block;border-radius:50%;}
+  .teamgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+  .teamcard{overflow:hidden;display:flex;flex-direction:column;}
+  .teamcard img{width:100%;height:260px;object-fit:cover;display:block;}
+  .teamcard .body{padding:26px;flex:1;display:flex;flex-direction:column;}
+  @media (max-width:1100px){.nav-list{display:none;}}
+  @media (max-width:900px){.teamgrid{grid-template-columns:1fr 1fr !important;}}
+  @media (max-width:600px){.teamgrid{grid-template-columns:1fr !important;}}
+</style>
+
+</head>
+<body>
+<div>
+  <div style="background:#141311;border-bottom:1px solid var(--line);padding:8px 0;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;font-size:12px;letter-spacing:.12em;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+      <span>FREE ACCESS. NO SUBSCRIPTIONS. NO MERCH DROPS.</span>
+      <span>WEST VIRGINIA FACILITY — SUMMER 2027</span>
+    </div>
+  </div>
+
+  <header style="display:flex;align-items:center;justify-content:space-between;padding:16px 32px;max-width:1280px;margin:0 auto;gap:18px;flex-wrap:wrap;">
+    <a href="index.html" style="display:flex;align-items:center;gap:12px;">
+      <img class="badge-img" src="images/cruc-man-final.png" alt="O'Dark Hour emblem" style="width:46px;height:46px;object-fit:cover;">
+      <span style="font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.12em;">O'DARK HOUR</span>
+    </a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html">HOME</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="About.html">ABOUT ▾</a>
+          <div class="dropdown">
+            <a href="Team.html">Team</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Team.html" class="current">TEAM ▾</a>
+          <div class="dropdown">
+            <a href="TeamLT.html">LT — Founder &amp; Chief Trainer</a>
+            <a href="TeamDrJW.html">Dr. Jamie Williams</a>
+            <a href="TeamTD.html">TD — Chief Trainer, Security &amp; Tactics</a>
+            <a href="TeamPK.html">PK — Senior Trainer</a>
+            <a href="TeamShanks.html">Shanks — Senior Trainer</a>
+            <a href="TeamB.html">B. — Chief Trainer, Yoga &amp; Running</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Warfighter.html">WARFIGHTER ▾</a>
+          <div class="dropdown">
+            <a href="Warfighter.html#january">January 2026 — Everyone Has An Angel</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Peacemaker.html">PEACEMAKER ▾</a>
+          <div class="dropdown">
+            <a href="Peacemaker.html#november">November 2026 — No Armor Nor Sword</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="CrucibleProtocol.html">CRUCIBLE PROTOCOL ▾</a>
+          <div class="dropdown">
+            <a href="CrucibleProtocol.html#explained">Crucible Protocol Explained</a>
+            <a href="CrucibleProtocol.html#blink-factor">Blink Factor Explained</a>
+            <a href="CrucibleProtocol.html#binaural-beats">Binaural Beats Explained</a>
+            <a href="CrucibleProtocol.html#instantiation">Instantiation Platform Activities</a>
+            <a class="sub" href="ScreeningRoomBuild.html">Screening Room Activity</a>
+            <a class="sub" href="InductionRelaxation.html">Induction Relaxation Activity</a>
+            <a class="sub" href="ExtractionAwaken.html">Extraction Awaken Activity</a>
+            <a class="sub" href="GripStrength.html">Grip Strength Activity</a>
+            <a class="sub" href="CrucibleProtocol.html#instantiation">Crucible &amp; Blink Fusion Activity</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Partners.html">PARTNERS ▾</a>
+          <div class="dropdown">
+            <a href="Partners.html#eagle-globe-axle">Eagle, Globe &amp; Axle</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="ReadAndWatch.html">READ &amp; WATCH ▾</a>
+          <div class="dropdown">
+            <a href="ReadAndWatch.html#books">Intro Book Links</a>
+            <a href="ReadAndWatch.html#watch">Intro Watch Links</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Links.html">LINKS ▾</a>
+          <div class="dropdown">
+            <a href="Links.html#intro">Intro</a>
+            <a href="Links.html#january">January</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section style="padding:60px 32px 20px;max-width:860px;margin:0 auto;border-top:1px solid var(--line);text-align:center;">
+    <div class="kicker">O'Dark Hour Team</div>
+    <h1 style="font-size:48px;margin-top:14px;">Former Operators. Trainers. Scientists. No Priests.</h1>
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:20px;">The O'Dark Hour Team is purpose-built: former members of elite military and law-enforcement units, fitness and strength trainers, nutrition-science professionals, experts in sports hypnosis and NLP, and professional athletes. Not one of us is a priest, rabbi, imam, or shaman, and none of us is a medical doctor or mental-health professional. We are not here to heal, teach, or instruct — only to share what we've taken from our own crucibles. We introduce new team members here as they join us.</p>
+  </section>
+
+  <section style="padding:50px 32px 60px;max-width:1280px;margin:0 auto;">
+    <div class="teamgrid">
+      <a class="card teamcard" href="TeamLT.html">
+        <img src="images/lt-intro-card.png" alt="LT — Founder, Lead Curator, and Chief Trainer">
+        <div class="body">
+          <div class="kicker">Founder</div>
+          <h2 style="font-size:24px;margin-top:10px;">"LT"</h2>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px;flex:1;">Founder, Lead Curator, and Chief Trainer</p>
+          <div style="font-size:12px;letter-spacing:.08em;margin-top:16px;border-top:1px solid var(--line);padding-top:14px;">READ FULL BIO →</div>
+        </div>
+      </a>
+      <a class="card teamcard" href="TeamDrJW.html">
+        <img src="images/drjw-card.png" alt="Dr. Jamie Williams — Warrior/Poet and Lead Trainer for System Thinking &amp; Mindset">
+        <div class="body">
+          <div class="kicker">Lead Trainer</div>
+          <h2 style="font-size:24px;margin-top:10px;">Dr. Jamie Williams</h2>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px;flex:1;">Warrior/Poet and Lead Trainer for System Thinking &amp; Mindset</p>
+          <div style="font-size:12px;letter-spacing:.08em;margin-top:16px;border-top:1px solid var(--line);padding-top:14px;">READ FULL BIO →</div>
+        </div>
+      </a>
+      <a class="card teamcard" href="TeamTD.html">
+        <img src="images/td-card.png" alt="TD — Chief Trainer, Personal Security &amp; Defensive Tactics / Emergency &amp; Crisis Management">
+        <div class="body">
+          <div class="kicker">Chief Trainer</div>
+          <h2 style="font-size:24px;margin-top:10px;">"TD"</h2>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px;flex:1;">Personal Security &amp; Defensive Tactics / Emergency &amp; Crisis Management</p>
+          <div style="font-size:12px;letter-spacing:.08em;margin-top:16px;border-top:1px solid var(--line);padding-top:14px;">READ FULL BIO →</div>
+        </div>
+      </a>
+      <a class="card teamcard" href="TeamPK.html">
+        <img src="images/pk-card.png" alt="PK — Senior Trainer">
+        <div class="body">
+          <div class="kicker">Senior Trainer</div>
+          <h2 style="font-size:24px;margin-top:10px;">"PK"</h2>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px;flex:1;">Personal Security &amp; Defensive Tactics / Health, Fitness &amp; Vitality</p>
+          <div style="font-size:12px;letter-spacing:.08em;margin-top:16px;border-top:1px solid var(--line);padding-top:14px;">READ FULL BIO →</div>
+        </div>
+      </a>
+      <a class="card teamcard" href="TeamShanks.html">
+        <img src="images/shanks-card.png" alt="Shanks — Senior Trainer">
+        <div class="body">
+          <div class="kicker">Senior Trainer</div>
+          <h2 style="font-size:24px;margin-top:10px;">"Shanks"</h2>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px;flex:1;">Personal Security &amp; Defensive Tactics / Health, Fitness &amp; Vitality</p>
+          <div style="font-size:12px;letter-spacing:.08em;margin-top:16px;border-top:1px solid var(--line);padding-top:14px;">READ FULL BIO →</div>
+        </div>
+      </a>
+      <a class="card teamcard" href="TeamB.html">
+        <img src="images/b-card.png" alt="B. — Chief Trainer, Yoga and Distance Running">
+        <div class="body">
+          <div class="kicker">Chief Trainer</div>
+          <h2 style="font-size:24px;margin-top:10px;">"B."</h2>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px;flex:1;">Yoga &amp; Distance Running</p>
+          <div style="font-size:12px;letter-spacing:.08em;margin-top:16px;border-top:1px solid var(--line);padding-top:14px;">READ FULL BIO →</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section style="padding:0 32px 60px;max-width:1280px;margin:0 auto;">
+    <div class="card" style="padding:40px;text-align:center;opacity:.65;">
+      <div class="kicker">More Team Members</div>
+      <p style="color:var(--muted);font-size:14px;margin-top:10px;">This page updates as new members join the O'Dark Hour Team.</p>
+    </div>
+  </section>
+
+  <footer style="padding:40px 32px 60px;max-width:1280px;margin:0 auto;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end;">
+    <div>
+      <div style="font-family:'Oswald',sans-serif;font-size:22px;letter-spacing:.1em;">LET'S GET TO WORK.</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:8px;">— The O'Dark Hour Team</div>
+    </div>
+    <div style="color:var(--muted);font-size:12px;">© O'Dark Hour. Updated monthly.</div>
+  </footer>
+</div>
+</body>
+</html>

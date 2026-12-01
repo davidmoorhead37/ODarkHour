@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O'Dark Hour — Screening Room Build Activity</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{--bg:#0b0b0a;--panel:#141311;--text:#ece8e1;--muted:#9b958c;--line:rgba(236,232,225,.14);--accent:#7d8a93;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Work Sans',sans-serif;}
+  h1,h2,h3{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0;font-weight:600;}
+  a{color:var(--text);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  .kicker{font-family:'Oswald',sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--muted);}
+  .has-dropdown{position:relative;}
+  .dropdown{position:absolute;top:100%;left:0;min-width:230px;background:var(--panel);border:1px solid var(--line);padding:8px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .15s ease,transform .15s ease,visibility .15s;z-index:30;}
+  .has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  .dropdown a{display:block;padding:9px 11px;font-size:13px;border-radius:2px;}
+  .dropdown a:hover{background:rgba(255,255,255,.06);}
+  .dropdown .sub{padding-left:22px;font-size:12px;color:var(--muted);}
+  .card{background:var(--panel);border:1px solid var(--line);}
+  .tag{border:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.08em;}
+  .nav-list{display:flex;gap:17px;list-style:none;margin:0;padding:0;font-size:11.5px;letter-spacing:.05em;align-items:center;white-space:nowrap;}
+  .nav-list .current{color:var(--accent);}
+  .badge-img{display:block;border-radius:50%;}
+  .script p{font-size:16.5px;line-height:2;color:#ded8cb;margin:0 0 18px;}
+  .cue{margin:30px 0;padding:28px 30px;border:1px solid var(--accent);background:rgba(125,138,147,.07);}
+  .pager{display:flex;gap:16px;flex-wrap:wrap;}
+  .pager > a{flex:1 1 300px;}
+  @media (max-width:1100px){.nav-list{display:none;}}
+</style>
+
+</head>
+<body>
+<div>
+  <div style="background:#141311;border-bottom:1px solid var(--line);padding:8px 0;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;font-size:12px;letter-spacing:.12em;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+      <span>FREE ACCESS. NO SUBSCRIPTIONS. NO MERCH DROPS.</span>
+      <span>WEST VIRGINIA FACILITY — SUMMER 2027</span>
+    </div>
+  </div>
+
+  <header style="display:flex;align-items:center;justify-content:space-between;padding:16px 32px;max-width:1280px;margin:0 auto;gap:18px;flex-wrap:wrap;">
+    <a href="index.html" style="display:flex;align-items:center;gap:12px;">
+      <img class="badge-img" src="images/cruc-man-final.png" alt="O'Dark Hour emblem" style="width:46px;height:46px;object-fit:cover;">
+      <span style="font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.12em;">O'DARK HOUR</span>
+    </a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html">HOME</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="About.html">ABOUT ▾</a>
+          <div class="dropdown">
+            <a href="Team.html">Team</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Team.html">TEAM ▾</a>
+          <div class="dropdown">
+            <a href="TeamLT.html">LT — Founder &amp; Chief Trainer</a>
+            <a href="TeamDrJW.html">Dr. Jamie Williams</a>
+            <a href="TeamTD.html">TD — Chief Trainer, Security &amp; Tactics</a>
+            <a href="TeamPK.html">PK — Senior Trainer</a>
+            <a href="TeamShanks.html">Shanks — Senior Trainer</a>
+            <a href="TeamB.html">B. — Chief Trainer, Yoga &amp; Running</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Warfighter.html">WARFIGHTER ▾</a>
+          <div class="dropdown">
+            <a href="Warfighter.html#january">January 2026 — Everyone Has An Angel</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Peacemaker.html">PEACEMAKER ▾</a>
+          <div class="dropdown">
+            <a href="Peacemaker.html#november">November 2026 — No Armor Nor Sword</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="CrucibleProtocol.html">CRUCIBLE PROTOCOL ▾</a>
+          <div class="dropdown">
+            <a href="CrucibleProtocol.html#explained">Crucible Protocol Explained</a>
+            <a href="CrucibleProtocol.html#blink-factor">Blink Factor Explained</a>
+            <a href="CrucibleProtocol.html#binaural-beats">Binaural Beats Explained</a>
+            <a href="CrucibleProtocol.html#instantiation">Instantiation Platform Activities</a>
+            <a class="sub" href="ScreeningRoomBuild.html">Screening Room Activity</a>
+            <a class="sub" href="InductionRelaxation.html">Induction Relaxation Activity</a>
+            <a class="sub" href="ExtractionAwaken.html">Extraction Awaken Activity</a>
+            <a class="sub" href="GripStrength.html">Grip Strength Activity</a>
+            <a class="sub" href="CrucibleProtocol.html#instantiation">Crucible &amp; Blink Fusion Activity</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Partners.html">PARTNERS ▾</a>
+          <div class="dropdown">
+            <a href="Partners.html#eagle-globe-axle">Eagle, Globe &amp; Axle</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="ReadAndWatch.html">READ &amp; WATCH ▾</a>
+          <div class="dropdown">
+            <a href="ReadAndWatch.html#books">Intro Book Links</a>
+            <a href="ReadAndWatch.html#watch">Intro Watch Links</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Links.html">LINKS ▾</a>
+          <div class="dropdown">
+            <a href="Links.html#intro">Intro</a>
+            <a href="Links.html#january">January</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section style="padding:56px 32px 0;max-width:760px;margin:0 auto;border-top:1px solid var(--line);">
+    <a href="CrucibleProtocol.html#instantiation" style="font-size:12px;letter-spacing:.1em;color:var(--muted);">← INSTANTIATION PLATFORM ACTIVITIES</a>
+    <div style="margin-top:22px;">
+      <div class="kicker">Activity 02 of 05 — Stage B</div>
+      <h1 style="font-size:46px;margin-top:14px;">Screening Room Build Activity</h1>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;">
+        <span class="tag" style="padding:7px 13px;">~7 MIN</span>
+        <span class="tag" style="padding:7px 13px;">HEADPHONES RECOMMENDED</span>
+        <span class="tag" style="padding:7px 13px;">BINAURAL BEATS EMBEDDED</span>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:34px;padding:26px 28px;">
+      <div class="kicker">Before You Begin</div>
+      <p style="color:var(--muted);font-size:14px;line-height:1.75;margin-top:12px;">Complete the <a href="InductionRelaxation.html" style="text-decoration:underline;">Induction Relaxation Activity</a> first, and begin this one from within that same deeply relaxed, no-mind state. Here you construct the private screening room that becomes the platform for every rehearsal to come.</p>
+    </div>
+
+    <div class="card" style="margin-top:28px;overflow:hidden;">
+      <video autoplay loop muted playsinline poster="images/screening-room.png" style="display:block;width:100%;max-height:460px;object-fit:cover;">
+        <source src="video/screening-room.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <section class="script" style="padding:50px 32px 20px;max-width:760px;margin:0 auto;">
+    <p>Picture yourself standing in a clearing. Perhaps it is at the top of a mountain. Maybe in a field of lilacs. Or maybe on a beautiful beach. So long as it is a place that is appealing to you.</p>
+    <p>Imagine as vividly as possible the process of constructing a shelter for your screening room.</p>
+    <p>This is your place, so it could be a house, a cabin, a castle, a huge modern skyscraper, or perhaps your screening room exists in nature and is simply surrounded by tall and dense trees.</p>
+    <p>Do so however you like — build it from scratch, assemble it with items you've ordered, or simply call it into being with a wave of your head, a nod of your head, or a snap of your fingers.</p>
+    <p>Now choose your screening room seating. Perhaps it is a cozy couch, a comfy recliner, a director's chair, or a place to lie down in the cool grass.</p>
+    <p>Next, construct your viewing screen of choice. It may be a large high-definition television or a gigantic movie screen — whatever feels right for your viewing pleasure. Place it in front of you at a proper viewing distance.</p>
+    <p>Also place the speakers for the sound you want — position them for surround sound, heavy bass, sharp high treble, whatever mix pleases you.</p>
+    <p>Now make sure the room is enclosed so that external noise and activity cannot disturb you or interfere with your activity.</p>
+    <p>Add a door that only you can open. Make it thick and heavy and secure it with a locking mechanism. This could be an ornate wooden castle door encased in iron bars with a sturdy keyed lock, or something more modern made of steel and secured with a biometric mechanism like a fingerprint scanner.</p>
+    <p>Even if your screening room is in nature, surround it with something impenetrable and provide a way in and out for only yourself.</p>
+    <p>Now step through the door, from inside your newly constructed screening room to a lobby just on the other side of the entrance.</p>
+    <p>Right beside the door or entrance, place a small impervious vault or strongbox. Let your imagination free. Perhaps it is an old treasure chest encircled with chains and padlocks, or a thick titanium enclosure with hydraulics and a digital cryptographic keypad — whatever appeals to you and feels most secure.</p>
+    <p>Finally, create a clear path from your everyday life into this lobby — this could be a winding stairwell, a verdant forest trail, or something whimsical like a yellow brick road. Anything detailed that feels natural to you.</p>
+
+    <img src="images/forest-path-vault.png" alt="A locked door and strongbox at the end of a verdant forest path" style="display:block;width:100%;border:1px solid var(--line);margin:28px 0;">
+
+    <p>Walk down this path and away from the door into the usual events that comprise your day. Now turn around, looking down the path at the box and the door into your screening room.</p>
+
+    <div class="cue">
+      <div class="kicker" style="color:var(--accent);">Create Your Cue</div>
+      <p style="color:var(--text);font-size:15px;line-height:1.8;margin-top:12px;">Let's take a moment to create two cues here so that we can return to the screening room rapidly in the future. Try the word <em>"screen"</em>, or maybe <em>"observe,"</em> or perhaps <em>"witness."</em> Whatever suits you. At the same time, flex your neck, tilting your head back as though looking up just slightly.</p>
+      <p style="color:var(--muted);font-size:14px;line-height:1.8;margin-top:14px;">Do not crane or stress your neck. Just flex enough to move your head back and chin up perhaps an inch — maybe two. No need to strain. Do it again. Deep breath. Say "screen" and look up.</p>
+    </div>
+
+    <p>Good.</p>
+    <p style="color:var(--text);font-weight:500;">It is now time to reenter your normal waking awareness.</p>
+  </section>
+
+  <section style="padding:30px 32px 70px;max-width:760px;margin:0 auto;">
+    <div class="pager">
+      <a href="InductionRelaxation.html" class="card" style="display:block;padding:24px 26px;">
+        <div class="kicker">← Previous — 01 of 05</div>
+        <h3 style="font-size:18px;margin-top:10px;">Induction Relaxation Activity</h3>
+      </a>
+      <a href="ExtractionAwaken.html" class="card" style="display:block;padding:24px 26px;text-align:right;">
+        <div class="kicker">Next — 03 of 05 →</div>
+        <h3 style="font-size:18px;margin-top:10px;">Extraction Awaken Activity</h3>
+      </a>
+    </div>
+  </section>
+
+  <section style="padding:10px 32px 30px;max-width:1280px;margin:0 auto;">
+    <p style="font-size:12px;color:var(--muted);line-height:1.6;border-top:1px solid var(--line);padding-top:24px;margin:0;">Important note: we are not religious or spiritual counselors, medical doctors, mental-health professionals, or life coaches. If you are facing challenges in those areas, please seek a qualified professional.</p>
+  </section>
+
+  <footer style="padding:40px 32px 60px;max-width:1280px;margin:0 auto;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end;">
+    <div>
+      <div style="font-family:'Oswald',sans-serif;font-size:22px;letter-spacing:.1em;">LET'S GET TO WORK.</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:8px;">— The O'Dark Hour Team</div>
+    </div>
+    <div style="color:var(--muted);font-size:12px;">© O'Dark Hour. Updated monthly.</div>
+  </footer>
+</div>
+</body>
+</html>

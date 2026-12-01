@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>O'Dark Hour — Field Manual</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap">
+<style>
+  :root{--paper:#f1ece0;--ink:#1b1a17;--muted:#6f6a5e;--stamp:#a6402c;--line:rgba(27,26,23,.18);}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Source Serif 4',serif;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  a{color:var(--ink);text-decoration:none;}
+  .nav-list{display:flex;gap:24px;list-style:none;margin:0;padding:0;font-size:12px;letter-spacing:.06em;text-transform:uppercase;align-items:center;}
+  .has-dropdown{position:relative;}
+  .dropdown{position:absolute;top:100%;right:0;min-width:260px;background:var(--paper);border:1px solid var(--ink);padding:8px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .15s ease,transform .15s ease,visibility .15s;z-index:20;}
+  .has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  .dropdown a{display:block;padding:9px 10px;font-size:13px;text-transform:none;letter-spacing:0;font-family:'IBM Plex Mono',monospace;}
+  .dropdown a:hover{background:rgba(27,26,23,.06);}
+  .sec{display:grid;grid-template-columns:140px 1fr;gap:36px;padding:64px 32px;max-width:1200px;margin:0 auto;border-top:1px solid var(--line);}
+  .secnum{font-family:'IBM Plex Mono',monospace;font-size:72px;font-weight:600;color:var(--ink);line-height:1;}
+  @media (max-width:860px){.nav-list{display:none;}.sec{grid-template-columns:1fr;}.secnum{font-size:40px;}.idx3{grid-template-columns:1fr !important;}}
+</style>
+</helmet>
+<div>
+  <div style="padding:8px 0;border-bottom:1px solid var(--line);">
+    <div class="mono" style="max-width:1200px;margin:0 auto;padding:0 32px;font-size:11px;letter-spacing:.1em;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+      <span>CLASSIFICATION: OPEN ACCESS</span>
+      <span>REV. 2027.01 — WV FACILITY SUMMER 2027</span>
+    </div>
+  </div>
+
+  <header style="display:flex;align-items:center;justify-content:space-between;padding:22px 32px;max-width:1200px;margin:0 auto;gap:20px;flex-wrap:wrap;">
+    <div>
+      <a href="#top" class="mono" style="font-size:19px;font-weight:600;letter-spacing:.04em;">O'DARK HOUR</a>
+      <div style="font-style:italic;font-size:13px;color:var(--muted);margin-top:2px;">a field manual for vitality</div>
+    </div>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="#top">Home</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="#s01">About ▾</a>
+          <div class="dropdown">
+            <a href="#s01">§1 — Intro</a>
+            <a href="#s02">§2 — What Is The Crucible Protocol</a>
+            <a href="#s03">§3 — Site Navigation</a>
+            <a href="#s04">§4 — Team</a>
+          </div>
+        </li>
+        <li><a href="#s03">Warfighter</a></li>
+        <li><a href="#s03">Peacemaker</a></li>
+        <li><a href="#s02">Crucible Protocol</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="top" style="padding:70px 32px 90px;max-width:1200px;margin:0 auto;border-top:1px solid var(--ink);">
+    <div class="mono" style="font-size:12px;letter-spacing:.2em;color:var(--muted);">SECTION 00 — PREFACE</div>
+    <h1 style="font-size:60px;font-weight:600;line-height:1.1;margin:18px 0 0;max-width:780px;">Welcome to O'Dark Hour.</h1>
+    <p style="max-width:680px;font-size:17px;line-height:1.7;color:var(--muted);margin-top:26px;">
+      In the military, "O' Dark Thirty" means starting early to gain the advantage. O'Dark Hour is thirty minutes before that — a deliberate step earlier, into the propitious timing at the top of the hour, and a reference to the resilience forged in the bleakest hours of facing insurmountable challenges.
+    </p>
+    <a href="#s02" class="mono" style="display:inline-block;margin-top:34px;font-size:14px;letter-spacing:.06em;border:1px solid var(--ink);padding:14px 22px;">[ ENTER THE PROTOCOL ]</a>
+  </section>
+
+  <section id="s01" class="sec">
+    <div class="secnum">01</div>
+    <div>
+      <div class="mono" style="font-size:12px;letter-spacing:.2em;color:var(--muted);">INTRO</div>
+      <p style="font-size:26px;font-style:italic;line-height:1.5;margin:18px 0 0;max-width:680px;">
+        What if, every morning before your day began, you could spend five minutes achieving a personal best — exceeding anything you thought possible the day before?
+      </p>
+      <p style="color:var(--muted);font-size:16px;line-height:1.75;margin-top:24px;max-width:680px;">
+        O'Dark Hour introduces the CRUCIBLE PROTOCOL: a curated collection of activities, supported by readings, videos, and audio, built to place you at the pinnacle of your performance — and to raise that apex every single day. Unlike most fitness resources, we do not focus solely on the physical or the mental; we target their critical nexus.
+      </p>
+      <div style="margin-top:34px;border:1px solid var(--stamp);color:var(--stamp);display:inline-block;padding:16px 22px;transform:rotate(-1.5deg);">
+        <div class="mono" style="font-size:12px;letter-spacing:.14em;font-weight:600;">NO COST // NO SPONSORS // NO MERCH</div>
+        <div style="font-size:13px;margin-top:6px;color:var(--ink);">WV facility for bespoke training weekends opens Summer 2027. Scholarships by application.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="s02" class="sec">
+    <div class="secnum">02</div>
+    <div>
+      <div class="mono" style="font-size:12px;letter-spacing:.2em;color:var(--muted);">WHAT IS THE CRUCIBLE PROTOCOL</div>
+      <p style="color:var(--muted);font-size:16px;line-height:1.8;margin-top:18px;max-width:700px;">
+        A curated collection of contemplative readings that cultivate a balance of warrior mindset and tranquil cognizance — fused with activities that combine breathwork, visualization, and neurolinguistic programming while performing a physical task, some simple, others arduous. All are focused on providing the practitioner with an instant, repeatable method of conjuring their best self.
+      </p>
+      <div class="mono" style="margin-top:24px;display:flex;flex-wrap:wrap;gap:10px;font-size:12px;letter-spacing:.06em;color:var(--muted);">
+        <span style="border:1px solid var(--line);padding:8px 12px;">BREATHWORK</span>
+        <span style="border:1px solid var(--line);padding:8px 12px;">VISUALIZATION</span>
+        <span style="border:1px solid var(--line);padding:8px 12px;">NLP</span>
+        <span style="border:1px solid var(--line);padding:8px 12px;">PHYSICAL TASK</span>
+        <span style="border:1px solid var(--line);padding:8px 12px;">THE BLINK FACTOR</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="s03" class="sec">
+    <div class="secnum">03</div>
+    <div>
+      <div class="mono" style="font-size:12px;letter-spacing:.2em;color:var(--muted);">SITE NAVIGATION — TABLE OF CONTENTS</div>
+      <div class="idx3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:22px;">
+        <div style="background:var(--paper);padding:26px;">
+          <div class="mono" style="font-size:12px;color:var(--muted);">§3.1 — MONTHLY</div>
+          <h3 style="font-size:19px;margin:10px 0 0;">Warfighter</h3>
+          <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:8px;">Parables, recitations, and quotes forging the warrior archetype.</p>
+        </div>
+        <div style="background:var(--paper);padding:26px;">
+          <div class="mono" style="font-size:12px;color:var(--muted);">§3.2 — MONTHLY</div>
+          <h3 style="font-size:19px;margin:10px 0 0;">Peacemaker</h3>
+          <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:8px;">Contemplative prompts balancing the warrior with tranquility.</p>
+        </div>
+        <div style="background:var(--paper);padding:26px;">
+          <div class="mono" style="font-size:12px;color:var(--muted);">§3.3 — THE CORE</div>
+          <h3 style="font-size:19px;margin:10px 0 0;">Crucible Protocol</h3>
+          <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:8px;">Instantiation Activities — the baseline. Hold for two weeks before the archive.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="s04" class="sec">
+    <div class="secnum">04</div>
+    <div>
+      <div class="mono" style="font-size:12px;letter-spacing:.2em;color:var(--muted);">TEAM</div>
+      <p style="color:var(--muted);font-size:15px;line-height:1.75;margin-top:18px;max-width:700px;">Former members of elite military and law-enforcement units, strength coaches, nutrition scientists, sports-hypnosis and NLP experts, and professional athletes. None of us is a priest, rabbi, imam, shaman, or medical doctor — we are not here to heal, teach, or instruct, only to share what we've carried out of our own crucibles.</p>
+
+      <div style="margin-top:30px;border:1px solid var(--ink);display:flex;flex-wrap:wrap;">
+        <div style="width:160px;height:160px;border-right:1px solid var(--ink);display:flex;align-items:center;justify-content:center;text-align:center;flex:0 0 160px;">
+          <div class="mono" style="font-size:10px;letter-spacing:.08em;color:var(--muted);">PHOTO<br>ON FILE</div>
+        </div>
+        <div style="flex:1 1 320px;padding:24px;">
+          <div class="mono" style="font-size:11px;color:var(--muted);">PERSONNEL FILE — JANUARY</div>
+          <h3 style="font-size:26px;margin:8px 0 0;">"LT" — Founder, Chief Trainer, Lead Curator</h3>
+          <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:12px;">35+ years supporting military, intelligence, and law-enforcement objectives for U.S. and Allied governments. Competitive athlete; lifelong student of martial arts, health, and sports psychology.</p>
+          <div class="mono" style="margin-top:14px;display:flex;flex-wrap:wrap;gap:8px;font-size:11px;color:var(--muted);">
+            <span style="border:1px solid var(--line);padding:5px 9px;">KRAV MAGA</span>
+            <span style="border:1px solid var(--line);padding:5px 9px;">RUSSIAN SYSTEMA</span>
+            <span style="border:1px solid var(--line);padding:5px 9px;">HOLOTROPIC BREATHWORK</span>
+            <span style="border:1px solid var(--line);padding:5px 9px;">WIM HOF METHOD</span>
+          </div>
+        </div>
+      </div>
+      <blockquote style="margin:26px 0 0;font-size:18px;font-style:italic;line-height:1.6;max-width:680px;position:relative;padding-left:28px;border-left:2px solid var(--stamp);">"I wish no notoriety. I am simply a curator of a collection... My only hope for boast or brag is for how many I am able to share them with."</blockquote>
+    </div>
+  </section>
+
+  <section style="padding:30px 32px;max-width:1200px;margin:0 auto;">
+    <p class="mono" style="font-size:11px;color:var(--muted);line-height:1.7;border-top:1px solid var(--line);padding-top:22px;margin:0;">FOOTNOTE — We are not religious or spiritual counselors, medical doctors, mental-health professionals, or life coaches. If you are facing challenges in those areas, please seek a qualified professional.</p>
+  </section>
+
+  <footer style="padding:50px 32px 60px;max-width:1200px;margin:0 auto;border-top:1px solid var(--ink);display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:flex-end;">
+    <div>
+      <div class="mono" style="font-size:13px;letter-spacing:.08em;">END OF SECTION — LET'S GET TO WORK.</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:8px;font-style:italic;">— The O'Dark Hour Team</div>
+    </div>
+    <div class="mono" style="color:var(--muted);font-size:11px;">© O'DARK HOUR — UPDATED MONTHLY</div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6500}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>O'Dark Hour — Dawn Protocol</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;900&family=Karla:wght@400;500;600;700&display=swap">
+<style>
+  :root{--navy:#0f1b2e;--coral:#ff6b45;--amber:#ffb86b;--teal:#0f4a42;--cream:#fff8f0;--ink:#14213d;--muted:#5c6b78;--line:rgba(20,33,61,.12);}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:'Karla',sans-serif;}
+  h1,h2,h3{font-family:'Archivo',sans-serif;font-weight:800;margin:0;letter-spacing:-.01em;}
+  a{color:var(--ink);text-decoration:none;}
+  .pill{border-radius:999px;}
+  .card{background:#fff;border-radius:20px;box-shadow:0 10px 30px rgba(20,33,61,.08);}
+  .nav-list{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;font-weight:600;align-items:center;}
+  .has-dropdown{position:relative;}
+  .dropdown{position:absolute;top:calc(100% + 10px);left:0;min-width:250px;background:#fff;border-radius:16px;padding:10px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .15s ease,transform .15s ease,visibility .15s;z-index:20;box-shadow:0 14px 34px rgba(20,33,61,.14);}
+  .has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  .dropdown a{display:block;padding:10px 14px;font-size:14px;font-weight:500;border-radius:10px;}
+  .dropdown a:hover{background:rgba(255,107,69,.08);color:var(--coral);}
+  .kicker{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);}
+  .tag{background:#fff;border-radius:999px;font-size:13px;font-weight:600;color:var(--teal);box-shadow:0 6px 16px rgba(20,33,61,.06);}
+  @media (max-width:900px){.nav-list{display:none;}.hero-head{font-size:48px !important;}.grid3{grid-template-columns:1fr !important;}}
+</style>
+</helmet>
+<div>
+  <div style="background:linear-gradient(180deg,#0f1b2e 0%,#233655 40%,#ff8a52 80%,#ffc98a 100%);padding-bottom:1px;">
+    <div style="padding:8px 0;">
+      <div style="max-width:1200px;margin:0 auto;padding:0 32px;font-size:12px;letter-spacing:.08em;color:rgba(255,248,240,.75);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+        <span>FREE ACCESS · NO SUBSCRIPTIONS · NO MERCH DROPS</span>
+        <span>WEST VIRGINIA FACILITY — SUMMER 2027</span>
+      </div>
+    </div>
+
+    <header style="display:flex;align-items:center;justify-content:space-between;padding:18px 32px 30px;max-width:1200px;margin:0 auto;gap:20px;flex-wrap:wrap;">
+      <a href="#top" style="font-family:'Archivo',sans-serif;font-weight:900;font-size:20px;color:#fff8f0;">O'DARK HOUR</a>
+      <nav>
+        <ul class="nav-list" style="color:#fff8f0;">
+          <li><a href="#top" style="color:#fff8f0;">Home</a></li>
+          <li class="has-dropdown" tabindex="0">
+            <a href="#intro" style="color:#fff8f0;">About ▾</a>
+            <div class="dropdown">
+              <a href="#intro">Intro</a>
+              <a href="#crucible">What Is The Crucible Protocol</a>
+              <a href="#site-nav">Site Navigation</a>
+              <a href="#team">Team</a>
+            </div>
+          </li>
+          <li><a href="#site-nav" style="color:#fff8f0;">Warfighter</a></li>
+          <li><a href="#site-nav" style="color:#fff8f0;">Peacemaker</a></li>
+          <li><a href="#crucible" style="color:#fff8f0;">Crucible Protocol</a></li>
+        </ul>
+      </nav>
+      <a href="#crucible" class="pill" style="background:var(--coral);color:#fff8f0;padding:12px 22px;font-size:14px;font-weight:700;">Begin</a>
+    </header>
+
+    <section id="top" style="padding:40px 32px 120px;max-width:1200px;margin:0 auto;">
+      <div class="kicker" style="color:#ffd9b0;">Rise before O'Dark Thirty</div>
+      <h1 class="hero-head" style="font-size:76px;line-height:1.04;margin-top:16px;max-width:860px;color:#fff8f0;">Welcome to O'Dark Hour.</h1>
+      <p style="max-width:600px;font-size:18px;line-height:1.65;color:rgba(255,248,240,.85);margin-top:24px;">
+        Five minutes, every morning, before the day begins. A deliberate step earlier into the top of the hour — and into a personal best that exceeds anything you thought possible the day before.
+      </p>
+      <div style="display:flex;gap:16px;margin-top:36px;flex-wrap:wrap;">
+        <a href="#crucible" class="pill" style="background:#fff8f0;color:var(--navy);padding:16px 28px;font-size:14px;font-weight:700;">Enter The Crucible Protocol</a>
+        <a href="#intro" class="pill" style="border:1px solid rgba(255,248,240,.5);color:#fff8f0;padding:16px 28px;font-size:14px;font-weight:700;">Read The Briefing</a>
+      </div>
+    </section>
+  </div>
+
+  <section id="intro" style="padding:80px 32px 0;max-width:1200px;margin:0 auto;">
+    <div class="card" style="padding:52px;">
+      <div class="kicker">Intro</div>
+      <p style="font-family:'Archivo',sans-serif;font-weight:700;font-size:30px;line-height:1.35;margin-top:20px;max-width:780px;color:var(--ink);">
+        What if, every morning before your day began, you could spend five minutes achieving a personal best?
+      </p>
+      <p style="color:var(--muted);font-size:16px;line-height:1.75;margin-top:22px;max-width:720px;">
+        O'Dark Hour introduces the CRUCIBLE PROTOCOL: a curated collection of activities, supported by readings, videos, and audio, built to place you at the pinnacle of your performance — and raise that apex every single day. We don't train the physical or the mental alone; we target their critical nexus.
+      </p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;">
+        <span class="tag" style="padding:9px 16px;">Breathwork</span>
+        <span class="tag" style="padding:9px 16px;">Visualization</span>
+        <span class="tag" style="padding:9px 16px;">NLP</span>
+        <span class="tag" style="padding:9px 16px;">Physical Task</span>
+        <span class="tag" style="padding:9px 16px;">Vitality, not just fitness</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="crucible" style="padding:70px 32px;max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:48px;align-items:center;">
+    <div style="flex:1 1 380px;">
+      <div class="kicker">What Is The Crucible Protocol</div>
+      <h2 style="font-size:38px;margin-top:16px;">Body. Mind.<br>Extracorporeal.</h2>
+    </div>
+    <div class="card" style="flex:2 1 460px;padding:40px;color:var(--muted);font-size:16px;line-height:1.75;">
+      <p style="margin:0;">A curated collection of contemplative readings that cultivate a balance of warrior mindset and tranquil cognizance — fused with breathwork, visualization, and neurolinguistic programming while performing a physical task, some simple, others arduous.</p>
+      <p style="margin:16px 0 0;">All are focused on an instant, repeatable method of conjuring your best self: peak performance and enhanced vitality, every single morning.</p>
+    </div>
+  </section>
+
+  <section style="padding:0 32px 70px;max-width:1200px;margin:0 auto;">
+    <div style="background:var(--teal);border-radius:24px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between;">
+      <div style="max-width:600px;">
+        <h3 style="font-size:26px;color:#fff8f0;">Nothing here is for sale.</h3>
+        <p style="color:rgba(255,248,240,.8);font-size:15px;line-height:1.7;margin-top:12px;">No subscriptions. No sponsors. No merch drops. Everything is free, updated monthly. In late 2027 we open a West Virginia facility for bespoke solo training weekends — scholarships available by application.</p>
+      </div>
+      <a href="#team" class="pill" style="background:#fff8f0;color:var(--teal);padding:14px 26px;font-size:13px;font-weight:700;white-space:nowrap;">Meet The Team</a>
+    </div>
+  </section>
+
+  <section id="site-nav" style="padding:40px 32px 70px;max-width:1200px;margin:0 auto;">
+    <div class="kicker">Site Navigation</div>
+    <h2 style="font-size:34px;margin-top:16px;">Three fronts, one sunrise.</h2>
+    <div class="grid3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px;">
+      <div class="card" style="padding:28px;">
+        <div class="kicker">Monthly</div>
+        <h3 style="font-size:19px;margin-top:12px;">Warfighter</h3>
+        <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px;">Parables, recitations, and quotes that forge the warrior archetype.</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="kicker">Monthly</div>
+        <h3 style="font-size:19px;margin-top:12px;">Peacemaker</h3>
+        <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px;">Contemplative prompts that balance the warrior with peace and tranquility.</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="kicker">The Core</div>
+        <h3 style="font-size:19px;margin-top:12px;">Crucible Protocol</h3>
+        <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px;">The BLINK FACTOR and Instantiation Activities — practice the baseline for two weeks first.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" style="padding:20px 32px 60px;max-width:1200px;margin:0 auto;">
+    <div class="kicker">O'Dark Hour Team</div>
+    <h2 style="font-size:34px;margin-top:16px;max-width:760px;">Former operators. Trainers. Scientists. No priests.</h2>
+    <p style="color:var(--muted);font-size:15px;line-height:1.75;max-width:720px;margin-top:18px;">Former members of elite military and law-enforcement units, strength coaches, nutrition scientists, sports-hypnosis and NLP experts, and professional athletes — here to share what we've carried out of our own crucibles, not to heal, teach, or instruct.</p>
+
+    <div class="card" style="margin-top:36px;padding:40px;display:flex;flex-wrap:wrap;gap:32px;">
+      <div style="flex:1 1 240px;">
+        <div class="kicker">January Spotlight</div>
+        <h3 style="font-size:30px;margin-top:10px;">"LT"</h3>
+        <p style="color:var(--muted);font-size:14px;margin-top:6px;">Founder, Chief Trainer, Lead Curator</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;">
+          <span class="tag" style="padding:6px 12px;font-size:12px;">Krav Maga</span>
+          <span class="tag" style="padding:6px 12px;font-size:12px;">Russian Systema</span>
+          <span class="tag" style="padding:6px 12px;font-size:12px;">Holotropic Breathwork</span>
+          <span class="tag" style="padding:6px 12px;font-size:12px;">Wim Hof Method</span>
+        </div>
+      </div>
+      <div style="flex:2 1 360px;">
+        <p style="color:var(--muted);font-size:15px;line-height:1.7;margin:0;">Over 35 years supporting military, intelligence, and law-enforcement objectives for U.S. and Allied governments. A competitive athlete and lifelong student of martial arts, health, and sports psychology.</p>
+        <blockquote style="border-left:3px solid var(--coral);padding-left:20px;margin:20px 0 0;font-size:15px;line-height:1.7;font-style:italic;color:var(--ink);">"I wish no notoriety. I am simply a curator of a collection... My only hope for boast or brag is for how many I am able to share them with."</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:10px 32px 30px;max-width:1200px;margin:0 auto;">
+    <p style="font-size:12px;color:var(--muted);line-height:1.6;border-top:1px solid var(--line);padding-top:22px;margin:0;">Important note: we are not religious or spiritual counselors, medical doctors, mental-health professionals, or life coaches. If you are facing challenges in those areas, please seek a qualified professional.</p>
+  </section>
+
+  <footer style="padding:40px 32px 60px;max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end;">
+    <div>
+      <div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:22px;">Let's get to work.</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:8px;">— The O'Dark Hour Team</div>
+    </div>
+    <div style="color:var(--muted);font-size:12px;">© O'Dark Hour. Updated monthly.</div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

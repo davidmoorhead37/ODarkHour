@@ -1,0 +1,149 @@
+<!-- wp:html -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{--bg:#0b0b0a;--panel:#141311;--text:#ece8e1;--muted:#9b958c;--line:rgba(236,232,225,.14);--accent:#7d8a93;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Work Sans',sans-serif;}
+  h1,h2,h3{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0;font-weight:600;}
+  a{color:var(--text);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  .kicker{font-family:'Oswald',sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--muted);}
+  .has-dropdown{position:relative;}
+  .dropdown{position:absolute;top:100%;left:0;min-width:230px;background:var(--panel);border:1px solid var(--line);padding:8px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .15s ease,transform .15s ease,visibility .15s;z-index:30;}
+  .has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  .dropdown a{display:block;padding:9px 11px;font-size:13px;border-radius:2px;}
+  .dropdown a:hover{background:rgba(255,255,255,.06);}
+  .dropdown .sub{padding-left:22px;font-size:12px;color:var(--muted);}
+  .card{background:var(--panel);border:1px solid var(--line);}
+  .tag{border:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.08em;}
+  .nav-list{display:flex;gap:17px;list-style:none;margin:0;padding:0;font-size:11.5px;letter-spacing:.05em;align-items:center;white-space:nowrap;}
+  .nav-list .current{color:var(--accent);}
+  .badge-img{display:block;border-radius:50%;}
+  @media (max-width:1100px){.nav-list{display:none;}}
+</style>
+
+
+<div>
+  <div style="background:#141311;border-bottom:1px solid var(--line);padding:8px 0;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;font-size:12px;letter-spacing:.12em;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+      <span>FREE ACCESS. NO SUBSCRIPTIONS. NO MERCH DROPS.</span>
+      <span>WEST VIRGINIA FACILITY — SUMMER 2027</span>
+    </div>
+  </div>
+
+  <header style="display:flex;align-items:center;justify-content:space-between;padding:16px 32px;max-width:1280px;margin:0 auto;gap:18px;flex-wrap:wrap;">
+    <a href="/" style="display:flex;align-items:center;gap:12px;">
+      <img class="badge-img" src="/wp-content/uploads/odarkhour/images/cruc-man-final.png" alt="O'Dark Hour emblem" style="width:46px;height:46px;object-fit:cover;">
+      <span style="font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.12em;">O'DARK HOUR</span>
+    </a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="/">HOME</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/about/">ABOUT ▾</a>
+          <div class="dropdown">
+            <a href="/team/">Team</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/team/">TEAM ▾</a>
+          <div class="dropdown">
+            <a href="/team-lt/">LT — Founder &amp; Chief Trainer</a>
+            <a href="/team-dr-jamie-williams/">Dr. Jamie Williams</a>
+            <a href="/team-td/">TD — Chief Trainer, Security &amp; Tactics</a>
+            <a href="/team-pk/">PK — Senior Trainer</a>
+            <a href="/team-shanks/">Shanks — Senior Trainer</a>
+            <a href="/team-b/">B. — Chief Trainer, Yoga &amp; Running</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/warfighter/">WARFIGHTER ▾</a>
+          <div class="dropdown">
+            <a href="/warfighter/#january">January 2026 — Everyone Has An Angel</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/peacemaker/">PEACEMAKER ▾</a>
+          <div class="dropdown">
+            <a href="/peacemaker/#november">November 2026 — No Armor Nor Sword</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/crucible-protocol/">CRUCIBLE PROTOCOL ▾</a>
+          <div class="dropdown">
+            <a href="/crucible-protocol/#explained">Crucible Protocol Explained</a>
+            <a href="/crucible-protocol/#blink-factor">Blink Factor Explained</a>
+            <a href="/crucible-protocol/#binaural-beats">Binaural Beats Explained</a>
+            <a href="/crucible-protocol/#instantiation">Instantiation Platform Activities</a>
+            <a class="sub" href="/screening-room-build/">Screening Room Activity</a>
+            <a class="sub" href="/induction-relaxation/">Induction Relaxation Activity</a>
+            <a class="sub" href="/extraction-awaken/">Extraction Awaken Activity</a>
+            <a class="sub" href="/grip-strength/">Grip Strength Activity</a>
+            <a class="sub" href="/crucible-protocol/#instantiation">Crucible &amp; Blink Fusion Activity</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/partners/" class="current">PARTNERS ▾</a>
+          <div class="dropdown">
+            <a href="/partners/#eagle-globe-axle">Eagle, Globe &amp; Axle</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/read-watch/">READ &amp; WATCH ▾</a>
+          <div class="dropdown">
+            <a href="/read-watch/#books">Intro Book Links</a>
+            <a href="/read-watch/#watch">Intro Watch Links</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/links/">LINKS ▾</a>
+          <div class="dropdown">
+            <a href="/links/#intro">Intro</a>
+            <a href="/links/#january">January</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section style="padding:60px 32px 20px;max-width:860px;margin:0 auto;border-top:1px solid var(--line);text-align:center;">
+    <div class="kicker">Partners</div>
+    <h1 style="font-size:48px;margin-top:14px;">Who We Trust.</h1>
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:20px;">O'Dark Hour does not have sponsorship nor collaboration opportunities. Our opinions and recommendations are not for sale or trade. We reserve space on this page for organizations we know and trust, or personally participate in, and want to promote because we feel they will be of value and interest to our audience.</p>
+  </section>
+
+  <section id="eagle-globe-axle" style="padding:50px 32px;max-width:860px;margin:0 auto;">
+    <div class="card" style="padding:40px;display:flex;flex-wrap:wrap;gap:30px;align-items:center;">
+      <div style="flex:1 1 400px;">
+        <div class="kicker" style="color:var(--accent);">Contributing Team Member</div>
+        <h2 style="font-size:28px;margin-top:12px;">Eagle, Globe &amp; Axle</h2>
+        <p style="color:var(--accent);font-size:13px;letter-spacing:.06em;margin-top:8px;font-style:italic;">Off Road. No Excuses.</p>
+        <p style="color:var(--muted);font-size:14px;line-height:1.75;margin-top:14px;">Off-road adventures with an extreme passion of exploring and discovery; of self, the country, and the soul. A personal invitation to live, learn, and discover what lies beyond the next turn on the trail with a skilled and knowledgeable host. Built and tuned for the journey! The channel is hosted by <a href="/team-td/" style="border-bottom:1px solid var(--line);">TD</a>, a contributing member of the O'Dark Hour Team. His knowledge of history, off-road vehicles, navigating trails, overcoming obstacles, and enjoying nature is a perfect diversion from the stress of everyday life.</p>
+        <a href="https://www.youtube.com/@EagleGlobeAxle" style="display:inline-block;margin-top:18px;font-size:13px;letter-spacing:.08em;border-bottom:1px solid var(--line);padding-bottom:3px;">YOUTUBE.COM/@EAGLEGLOBEAXLE ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:30px 32px 60px;max-width:860px;margin:0 auto;">
+    <div class="card" style="padding:40px;text-align:center;opacity:.65;">
+      <div class="kicker">More Partners</div>
+      <p style="color:var(--muted);font-size:14px;margin-top:10px;">This page updates as the Team finds more organizations worth your trust.</p>
+    </div>
+  </section>
+
+  <section style="padding:20px 32px 30px;max-width:860px;margin:0 auto;">
+    <div style="border-top:1px solid var(--line);padding-top:26px;">
+      <div class="kicker">Disclaimer</div>
+      <p style="color:var(--muted);font-size:12.5px;line-height:1.7;margin-top:14px;">Recommendation of our Partners does not constitute a formal endorsement by O'Dark Hour. Upon following any link that takes you away from the O'Dark Hour website and engaging with any person or business identified as a Partner, you acknowledge and agree that O'Dark Hour is not a party to, and shall have no legal responsibility or liability for, any agreement, transaction, or other arrangement you may enter into with such Partners.</p>
+      <p style="color:var(--muted);font-size:12.5px;line-height:1.7;margin-top:14px;">O'Dark Hour shall not be liable for any claims, losses, damages, costs, or other negative consequences of any kind (whether direct, indirect, incidental, consequential, or otherwise) arising out of or relating to your dealings with any Partner. Any decision to enter into an agreement or transaction with a Partner is solely between you and that Partner, and is undertaken entirely at your own risk.</p>
+    </div>
+  </section>
+
+  <footer style="padding:40px 32px 60px;max-width:1280px;margin:0 auto;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end;">
+    <div>
+      <div style="font-family:'Oswald',sans-serif;font-size:22px;letter-spacing:.1em;">LET'S GET TO WORK.</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:8px;">— The O'Dark Hour Team</div>
+    </div>
+    <div style="color:var(--muted);font-size:12px;">© O'Dark Hour. Updated monthly.</div>
+  </footer>
+</div>
+<!-- /wp:html -->

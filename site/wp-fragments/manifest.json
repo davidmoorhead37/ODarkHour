@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "",
+    "title": "O'Dark Hour — Home",
+    "file": "home.html"
+  },
+  {
+    "slug": "coming-soon",
+    "title": "O'Dark Hour — Coming Soon",
+    "file": "coming-soon.html"
+  },
+  {
+    "slug": "about",
+    "title": "O'Dark Hour — About",
+    "file": "about.html"
+  },
+  {
+    "slug": "team",
+    "title": "O'Dark Hour — Team",
+    "file": "team.html"
+  },
+  {
+    "slug": "team-lt",
+    "title": "O'Dark Hour — Team — LT",
+    "file": "team-lt.html"
+  },
+  {
+    "slug": "team-dr-jamie-williams",
+    "title": "O'Dark Hour — Team — Dr. Jamie Williams",
+    "file": "team-dr-jamie-williams.html"
+  },
+  {
+    "slug": "team-td",
+    "title": "O'Dark Hour — Team — TD",
+    "file": "team-td.html"
+  },
+  {
+    "slug": "team-pk",
+    "title": "O'Dark Hour — Team — PK",
+    "file": "team-pk.html"
+  },
+  {
+    "slug": "team-shanks",
+    "title": "O'Dark Hour — Team — Shanks",
+    "file": "team-shanks.html"
+  },
+  {
+    "slug": "team-b",
+    "title": "O'Dark Hour — Team — B.",
+    "file": "team-b.html"
+  },
+  {
+    "slug": "warfighter",
+    "title": "O'Dark Hour — Warfighter",
+    "file": "warfighter.html"
+  },
+  {
+    "slug": "peacemaker",
+    "title": "O'Dark Hour — Peacemaker",
+    "file": "peacemaker.html"
+  },
+  {
+    "slug": "crucible-protocol",
+    "title": "O'Dark Hour — Crucible Protocol",
+    "file": "crucible-protocol.html"
+  },
+  {
+    "slug": "induction-relaxation",
+    "title": "O'Dark Hour — Induction Relaxation Activity",
+    "file": "induction-relaxation.html"
+  },
+  {
+    "slug": "screening-room-build",
+    "title": "O'Dark Hour — Screening Room Build Activity",
+    "file": "screening-room-build.html"
+  },
+  {
+    "slug": "extraction-awaken",
+    "title": "O'Dark Hour — Extraction Awaken Activity",
+    "file": "extraction-awaken.html"
+  },
+  {
+    "slug": "grip-strength",
+    "title": "O'Dark Hour — Grip Strength Activity",
+    "file": "grip-strength.html"
+  },
+  {
+    "slug": "partners",
+    "title": "O'Dark Hour — Partners",
+    "file": "partners.html"
+  },
+  {
+    "slug": "read-watch",
+    "title": "O'Dark Hour — Read &amp; Watch",
+    "file": "read-watch.html"
+  },
+  {
+    "slug": "links",
+    "title": "O'Dark Hour — Links",
+    "file": "links.html"
+  }
+]

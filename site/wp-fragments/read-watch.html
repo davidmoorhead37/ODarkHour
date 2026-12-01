@@ -1,0 +1,170 @@
+<!-- wp:html -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{--bg:#0b0b0a;--panel:#141311;--text:#ece8e1;--muted:#9b958c;--line:rgba(236,232,225,.14);--accent:#7d8a93;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Work Sans',sans-serif;}
+  h1,h2,h3{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0;font-weight:600;}
+  a{color:var(--text);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  .kicker{font-family:'Oswald',sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--muted);}
+  .has-dropdown{position:relative;}
+  .dropdown{position:absolute;top:100%;left:0;min-width:230px;background:var(--panel);border:1px solid var(--line);padding:8px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .15s ease,transform .15s ease,visibility .15s;z-index:30;}
+  .has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  .dropdown a{display:block;padding:9px 11px;font-size:13px;border-radius:2px;}
+  .dropdown a:hover{background:rgba(255,255,255,.06);}
+  .dropdown .sub{padding-left:22px;font-size:12px;color:var(--muted);}
+  .card{background:var(--panel);border:1px solid var(--line);}
+  .tag{border:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.08em;}
+  .nav-list{display:flex;gap:17px;list-style:none;margin:0;padding:0;font-size:11.5px;letter-spacing:.05em;align-items:center;white-space:nowrap;}
+  .nav-list .current{color:var(--accent);}
+  .badge-img{display:block;border-radius:50%;}
+  .slot{border:1px dashed var(--line);padding:26px;text-align:center;}
+  @media (max-width:1100px){.nav-list{display:none;}}
+  @media (max-width:900px){.slotgrid{grid-template-columns:1fr !important;}}
+</style>
+
+
+<div>
+  <div style="background:#141311;border-bottom:1px solid var(--line);padding:8px 0;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;font-size:12px;letter-spacing:.12em;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+      <span>FREE ACCESS. NO SUBSCRIPTIONS. NO MERCH DROPS.</span>
+      <span>WEST VIRGINIA FACILITY — SUMMER 2027</span>
+    </div>
+  </div>
+
+  <header style="display:flex;align-items:center;justify-content:space-between;padding:16px 32px;max-width:1280px;margin:0 auto;gap:18px;flex-wrap:wrap;">
+    <a href="/" style="display:flex;align-items:center;gap:12px;">
+      <img class="badge-img" src="/wp-content/uploads/odarkhour/images/cruc-man-final.png" alt="O'Dark Hour emblem" style="width:46px;height:46px;object-fit:cover;">
+      <span style="font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.12em;">O'DARK HOUR</span>
+    </a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="/">HOME</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/about/">ABOUT ▾</a>
+          <div class="dropdown">
+            <a href="/team/">Team</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/team/">TEAM ▾</a>
+          <div class="dropdown">
+            <a href="/team-lt/">LT — Founder &amp; Chief Trainer</a>
+            <a href="/team-dr-jamie-williams/">Dr. Jamie Williams</a>
+            <a href="/team-td/">TD — Chief Trainer, Security &amp; Tactics</a>
+            <a href="/team-pk/">PK — Senior Trainer</a>
+            <a href="/team-shanks/">Shanks — Senior Trainer</a>
+            <a href="/team-b/">B. — Chief Trainer, Yoga &amp; Running</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/warfighter/">WARFIGHTER ▾</a>
+          <div class="dropdown">
+            <a href="/warfighter/#january">January 2026 — Everyone Has An Angel</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/peacemaker/">PEACEMAKER ▾</a>
+          <div class="dropdown">
+            <a href="/peacemaker/#november">November 2026 — No Armor Nor Sword</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/crucible-protocol/">CRUCIBLE PROTOCOL ▾</a>
+          <div class="dropdown">
+            <a href="/crucible-protocol/#explained">Crucible Protocol Explained</a>
+            <a href="/crucible-protocol/#blink-factor">Blink Factor Explained</a>
+            <a href="/crucible-protocol/#binaural-beats">Binaural Beats Explained</a>
+            <a href="/crucible-protocol/#instantiation">Instantiation Platform Activities</a>
+            <a class="sub" href="/screening-room-build/">Screening Room Activity</a>
+            <a class="sub" href="/induction-relaxation/">Induction Relaxation Activity</a>
+            <a class="sub" href="/extraction-awaken/">Extraction Awaken Activity</a>
+            <a class="sub" href="/grip-strength/">Grip Strength Activity</a>
+            <a class="sub" href="/crucible-protocol/#instantiation">Crucible &amp; Blink Fusion Activity</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/partners/">PARTNERS ▾</a>
+          <div class="dropdown">
+            <a href="/partners/#eagle-globe-axle">Eagle, Globe &amp; Axle</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/read-watch/" class="current">READ &amp; WATCH ▾</a>
+          <div class="dropdown">
+            <a href="/read-watch/#books">Intro Book Links</a>
+            <a href="/read-watch/#watch">Intro Watch Links</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="/links/">LINKS ▾</a>
+          <div class="dropdown">
+            <a href="/links/#intro">Intro</a>
+            <a href="/links/#january">January</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section style="padding:60px 32px 20px;max-width:860px;margin:0 auto;border-top:1px solid var(--line);text-align:center;">
+    <div class="kicker">Read &amp; Watch</div>
+    <h1 style="font-size:48px;margin-top:14px;">Curated, Not Sold.</h1>
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:20px;">No affiliate links. No algorithmic recommendations. Just the books, articles, and videos the O'Dark Hour Team has found genuinely worth your time — organized to support the INTRO material and each month's WARFIGHTER, PEACEMAKER, and CRUCIBLE PROTOCOL content.</p>
+  </section>
+
+  <section id="books" style="padding:60px 32px 10px;max-width:860px;margin:0 auto;">
+    <div class="kicker">Intro Book Links</div>
+    <div class="slotgrid" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:20px;">
+      <div class="card" style="padding:22px;">
+        <div class="kicker" style="font-size:11px;">Book</div>
+        <h3 style="font-size:16px;margin-top:8px;line-height:1.3;">Iron Shirt Chi Kung</h3>
+        <p style="color:var(--muted);font-size:13px;margin-top:6px;">Mantak Chia</p>
+        <a href="https://www.amazon.com/Iron-Shirt-Kung-Mantak-Chia/dp/1594771049/ref=sr_1_1?crid=3E5HGHVYEXQ9A&dib=eyJ2IjoiMSJ9.7Vk8VZunGh6KCUR8hZW7-gEyf8OvE3SJB-DI2E0bbSL56eER7QcUMmmvJd0T13MUETkb6BVYuypD93fEqOy3X0yrZnDInpnCws3Cge2c1MIpDLwi9FjKgrp3o-g2PVJ6AQawCTRuBUZWU2OWA-Aq2BBjB6ZaHPiNahhuXgFl3Cdm72A6Rd-JVLExm_LwwPIdvbVyDKe_ZQz1din0ZLIs3qSIzL-UHAXzHe9hPvoGDE6f1GXBBr46L8QFcpUjG_XebRZr87xXRphar92LJUwFXLSKuY41tA_spCwUd_BBJAk.RUYYdSDtx0lJSjN32bW0YFZ2lo2Szfogr33orKe8bek&dib_tag=se&keywords=iron+shirt+qi+gong&qid=1793407370&sprefix=iron+shirt+qi+gon%2Caps%2C217&sr=8-1" style="display:inline-block;margin-top:12px;font-size:12px;letter-spacing:.06em;border-bottom:1px solid var(--line);padding-bottom:2px;">VIEW ON AMAZON ↗</a>
+      </div>
+      <div class="card" style="padding:22px;">
+        <div class="kicker" style="font-size:11px;">Book</div>
+        <h3 style="font-size:16px;margin-top:8px;line-height:1.3;">The Holographic Universe: The Revolutionary Theory of Reality — A Science and Philosophy Book on Quantum Physics and the Paranormal</h3>
+        <p style="color:var(--muted);font-size:13px;margin-top:6px;">Michael Talbot</p>
+        <a href="https://www.amazon.com/clp/0062014102?lv=shuf&channelId=520" style="display:inline-block;margin-top:12px;font-size:12px;letter-spacing:.06em;border-bottom:1px solid var(--line);padding-bottom:2px;">VIEW ON AMAZON ↗</a>
+      </div>
+      <div class="card" style="padding:22px;">
+        <div class="kicker" style="font-size:11px;">Book</div>
+        <h3 style="font-size:16px;margin-top:8px;line-height:1.3;">Breathing for Warriors: Master Your Breath</h3>
+        <p style="color:var(--muted);font-size:13px;margin-top:6px;">Dr. Belisa Vranich and Brian Sabin</p>
+        <a href="https://www.amazon.com/Breathing-Warriors-Endurance-Precision-Unshakable/dp/1250308224/ref=sr_1_1?crid=1DQQC272S8RMP&dib=eyJ2IjoiMSJ9.nYn0EzIoUVU7jAnKtXwPUpv7usu2gjYPXN-6PCCLd8-4xa_w_zu8jniGFei036fNf_yEu32-fwLCVewrVepCmz4HwoQzth027Q1ZLa3gCAEQhqkCq-oppaBC_0Lv75LaNAhR51PaJalm178Hh6uNvIeA1I5bnbUAOv04ddWD5HQ9agxdTkJYGs5kN0rJZ0LMajWBYWcILWZo2RWlLbXgRhhZv6dWjTzl_1ZFeB1e-8Q.gcgg96gCyca_JwY4sQBu59LEXYk7t-WdQ8NGTdxWO2M&dib_tag=se&keywords=breathing+for+warriors&qid=1793407251&sprefix=breathing+for+warrior%2Caps%2C242&sr=8-1" style="display:inline-block;margin-top:12px;font-size:12px;letter-spacing:.06em;border-bottom:1px solid var(--line);padding-bottom:2px;">VIEW ON AMAZON ↗</a>
+      </div>
+      <div class="card" style="padding:22px;">
+        <div class="kicker" style="font-size:11px;">Book</div>
+        <h3 style="font-size:16px;margin-top:8px;line-height:1.3;">Let Every Breath</h3>
+        <p style="color:var(--muted);font-size:13px;margin-top:6px;">Vladimir Vasiliev with Scott Meredith, Ph.D.</p>
+        <a href="https://www.russianmartialart.com/catalog/product_info.php?products_id=115" style="display:inline-block;margin-top:12px;font-size:12px;letter-spacing:.06em;border-bottom:1px solid var(--line);padding-bottom:2px;">RUSSIANMARTIALART.COM ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="watch" style="padding:50px 32px 10px;max-width:860px;margin:0 auto;">
+    <div class="kicker">Intro Watch Links</div>
+    <div class="slotgrid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px;">
+      <div class="slot"><div class="kicker" style="font-size:11px;">Slot 01</div><p style="color:var(--muted);font-size:13px;margin-top:10px;">Video to be added</p></div>
+      <div class="slot"><div class="kicker" style="font-size:11px;">Slot 02</div><p style="color:var(--muted);font-size:13px;margin-top:10px;">Video to be added</p></div>
+      <div class="slot"><div class="kicker" style="font-size:11px;">Slot 03</div><p style="color:var(--muted);font-size:13px;margin-top:10px;">Video to be added</p></div>
+    </div>
+  </section>
+
+  <section style="padding:50px 32px 60px;max-width:860px;margin:0 auto;">
+    <div class="card" style="padding:36px;text-align:center;">
+      <div class="kicker">January</div>
+      <p style="color:var(--muted);font-size:14px;margin-top:12px;">Each month's reading and watching list will archive here alongside that month's WARFIGHTER and PEACEMAKER content.</p>
+    </div>
+  </section>
+
+  <footer style="padding:40px 32px 60px;max-width:1280px;margin:0 auto;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end;">
+    <div>
+      <div style="font-family:'Oswald',sans-serif;font-size:22px;letter-spacing:.1em;">LET'S GET TO WORK.</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:8px;">— The O'Dark Hour Team</div>
+    </div>
+    <div style="color:var(--muted);font-size:12px;">© O'Dark Hour. Updated monthly.</div>
+  </footer>
+</div>
+<!-- /wp:html -->

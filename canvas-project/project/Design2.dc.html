@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>O'Dark Hour — Warfighter / Peacemaker</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Source+Sans+3:wght@400;500;600&display=swap">
+<style>
+  :root{--cream:#f4eee3;--ink:#241f1b;--muted:#6b6358;--rust:#9a3324;--sage:#4c6b57;--line:rgba(36,31,27,.14);}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:'Source Sans 3',sans-serif;}
+  h1,h2,h3{font-family:'Fraunces',serif;margin:0;font-weight:500;}
+  a{color:var(--ink);text-decoration:none;}
+  .nav-list{display:flex;gap:30px;list-style:none;margin:0;padding:0;font-size:13px;letter-spacing:.06em;text-transform:uppercase;align-items:center;}
+  .has-dropdown{position:relative;}
+  .dropdown{position:absolute;top:100%;left:50%;transform:translate(-50%,-6px);min-width:230px;background:#fff;border:1px solid var(--line);padding:10px;opacity:0;visibility:hidden;transition:opacity .15s ease,transform .15s ease,visibility .15s;z-index:20;text-align:left;box-shadow:0 10px 24px rgba(36,31,27,.08);}
+  .has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{opacity:1;visibility:visible;transform:translate(-50%,0);}
+  .dropdown a{display:block;padding:10px 12px;font-size:14px;text-transform:none;letter-spacing:0;border-radius:2px;}
+  .dropdown a:hover{background:rgba(36,31,27,.05);}
+  .kicker{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);}
+  @media (max-width:900px){.nav-list{display:none;}.split-hero{flex-direction:column !important;}.dual{grid-template-columns:1fr !important;}.hero-serif{font-size:40px !important;}}
+</style>
+</helmet>
+<div>
+  <header style="padding:24px 32px;max-width:1200px;margin:0 auto;text-align:center;">
+    <a href="#top" style="font-family:'Fraunces',serif;font-size:24px;font-style:italic;">O'Dark Hour</a>
+    <nav style="margin-top:14px;">
+      <ul class="nav-list" style="justify-content:center;">
+        <li><a href="#top">Home</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="#intro">About ▾</a>
+          <div class="dropdown">
+            <a href="#intro">Intro</a>
+            <a href="#crucible">What Is The Crucible Protocol</a>
+            <a href="#site-nav">Site Navigation</a>
+            <a href="#team">Team</a>
+          </div>
+        </li>
+        <li><a href="#warfighter" style="color:var(--rust);">Warfighter</a></li>
+        <li><a href="#peacemaker" style="color:var(--sage);">Peacemaker</a></li>
+        <li><a href="#crucible">Crucible Protocol</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="top" style="position:relative;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="split-hero" style="display:flex;min-height:520px;">
+      <div style="flex:1;background:#1b1b1a;color:var(--cream);padding:60px 48px;display:flex;flex-direction:column;justify-content:center;">
+        <div class="kicker" style="color:#c9a68f;">Warfighter</div>
+        <h1 class="hero-serif" style="font-size:52px;font-style:italic;line-height:1.2;margin-top:16px;max-width:460px;">Discipline. Resilience. Decisive action.</h1>
+      </div>
+      <div style="flex:1;background:var(--cream);color:var(--ink);padding:60px 48px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;text-align:right;">
+        <div class="kicker" style="color:var(--sage);">Peacemaker</div>
+        <h1 class="hero-serif" style="font-size:52px;font-style:italic;line-height:1.2;margin-top:16px;max-width:460px;">Tranquility. Reflection. Balance.</h1>
+      </div>
+    </div>
+    <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--cream);border:1px solid var(--ink);border-radius:999px;padding:22px 30px;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.25);">
+      <div style="font-family:'Fraunces',serif;font-size:14px;letter-spacing:.16em;white-space:nowrap;">CRUCIBLE<br>PROTOCOL</div>
+    </div>
+  </section>
+
+  <section id="intro" style="padding:80px 32px;max-width:860px;margin:0 auto;text-align:center;">
+    <div class="kicker">Welcome to O'Dark Hour</div>
+    <p style="font-family:'Fraunces',serif;font-style:italic;font-size:30px;line-height:1.4;margin-top:24px;">
+      What if, every morning before your day began, you could spend five minutes achieving a personal best — exceeding anything you thought possible the day before?
+    </p>
+    <p style="color:var(--muted);font-size:16px;line-height:1.75;margin-top:28px;">
+      In the military, "O' Dark Thirty" means starting early to gain the advantage. O'Dark Hour is thirty minutes before that — a deliberate step earlier, into the propitious timing at the top of the hour, and a reference to the resilience forged in the bleakest hours of facing insurmountable challenges. Unlike most fitness resources, we do not focus solely on the physical or the mental. We target their critical nexus.
+    </p>
+  </section>
+
+  <section id="crucible" style="padding:0 32px 90px;max-width:1200px;margin:0 auto;">
+    <div style="text-align:center;margin-bottom:48px;">
+      <div class="kicker">What Is The Crucible Protocol</div>
+      <h2 style="font-size:34px;margin-top:14px;">Two archetypes. One vitality.</h2>
+    </div>
+    <div class="dual" style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);">
+      <div id="warfighter" style="background:var(--cream);padding:44px;border-top:3px solid var(--rust);">
+        <div class="kicker" style="color:var(--rust);">The Warfighter Discipline</div>
+        <p style="margin-top:18px;font-size:16px;line-height:1.75;color:var(--muted);">Superior athletes and elite military and law-enforcement special-operations teams foster peak performance through a cultivated mental framework defined by unyielding discipline, emotional control, and the capacity to operate effectively under extreme stress and physical hardship — reframing setbacks as opportunities for growth.</p>
+      </div>
+      <div id="peacemaker" style="background:var(--cream);padding:44px;border-top:3px solid var(--sage);">
+        <div class="kicker" style="color:var(--sage);">The Peacemaker Balance</div>
+        <p style="margin-top:18px;font-size:16px;line-height:1.75;color:var(--muted);">The O'Dark Hour Team offers a balance to your warrior archetype by provisioning contemplative questions and thought-provoking prompts that focus your intentions on fostering peace and tranquility, both within and energetically outward — breathwork, visualization, and reflection, fused with physical practice.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 32px 90px;max-width:1200px;margin:0 auto;">
+    <div style="background:#1b1b1a;color:var(--cream);padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between;">
+      <div style="max-width:620px;">
+        <h3 style="font-size:24px;font-style:italic;">Nothing here is for sale.</h3>
+        <p style="color:#c9c2b7;font-size:15px;line-height:1.7;margin-top:12px;">No subscriptions. No sponsors. No merch drops. Everything is free, updated monthly. In late 2027 we open a West Virginia facility for bespoke solo training weekends — with scholarships available through application.</p>
+      </div>
+      <a href="#team" style="border:1px solid var(--cream);color:var(--cream);padding:14px 26px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;">Meet The Team</a>
+    </div>
+  </section>
+
+  <section id="site-nav" style="padding:0 32px 90px;max-width:1200px;margin:0 auto;text-align:center;">
+    <div class="kicker">Site Navigation</div>
+    <h2 style="font-size:32px;margin-top:14px;">Three fronts, one path.</h2>
+    <div class="dual" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px;text-align:left;">
+      <div style="padding:30px;border:1px solid var(--line);border-top:3px solid var(--rust);background:#fff;">
+        <div class="kicker" style="color:var(--rust);">Monthly</div>
+        <h3 style="font-size:19px;margin-top:12px;font-style:italic;">Warfighter</h3>
+        <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px;">A new parable, recitation, or quote each month for forging the warrior archetype.</p>
+      </div>
+      <div style="padding:30px;border:1px solid var(--line);border-top:3px solid var(--sage);background:#fff;">
+        <div class="kicker" style="color:var(--sage);">Monthly</div>
+        <h3 style="font-size:19px;margin-top:12px;font-style:italic;">Peacemaker</h3>
+        <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px;">A companion reflection each month, balancing intensity with tranquility.</p>
+      </div>
+      <div style="padding:30px;border:1px solid var(--line);border-top:3px solid var(--ink);background:#fff;">
+        <div class="kicker">The Core</div>
+        <h3 style="font-size:19px;margin-top:12px;font-style:italic;">Crucible Protocol</h3>
+        <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px;">The BLINK FACTOR and Instantiation Activities — practice the baseline for two weeks before the archive.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" style="padding:0 32px 60px;max-width:1000px;margin:0 auto;">
+    <div style="text-align:center;">
+      <div class="kicker">O'Dark Hour Team</div>
+      <h2 style="font-size:32px;margin-top:14px;">Operators. Trainers. Not priests.</h2>
+      <p style="color:var(--muted);font-size:15px;line-height:1.75;margin:20px auto 0;max-width:680px;">Former members of elite military and law-enforcement units, strength coaches, nutrition scientists, sports-hypnosis and NLP experts, and professional athletes — here to share what we've carried out of our own crucibles, not to heal, teach, or instruct.</p>
+    </div>
+
+    <div style="margin-top:44px;background:#fff;border:1px solid var(--line);padding:40px;display:flex;flex-wrap:wrap;gap:36px;">
+      <div style="flex:1 1 240px;">
+        <div class="kicker" style="color:var(--rust);">January Spotlight</div>
+        <h3 style="font-size:30px;font-style:italic;margin-top:10px;">"LT"</h3>
+        <p style="color:var(--muted);font-size:14px;margin-top:6px;">Founder, Chief Trainer, Lead Curator</p>
+      </div>
+      <div style="flex:2 1 360px;">
+        <p style="color:var(--muted);font-size:15px;line-height:1.7;margin:0;">Over 35 years supporting military, intelligence, and law-enforcement objectives for U.S. and Allied governments — a competitive athlete and lifelong student of martial arts, health, fitness, and sports psychology.</p>
+        <blockquote style="border-left:3px solid var(--sage);padding-left:20px;margin:20px 0 0;font-size:16px;line-height:1.7;font-style:italic;font-family:'Fraunces',serif;color:var(--ink);">"I wish no notoriety. I am simply a curator of a collection... My only hope for boast or brag is for how many I am able to share them with."</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:20px 32px;max-width:1000px;margin:0 auto;">
+    <p style="font-size:12px;color:var(--muted);line-height:1.6;border-top:1px solid var(--line);padding-top:22px;margin:0;text-align:center;">Important note: we are not religious or spiritual counselors, medical doctors, mental-health professionals, or life coaches. If you are facing challenges in those areas, please seek a qualified professional.</p>
+  </section>
+
+  <footer style="padding:50px 32px 60px;text-align:center;border-top:1px solid var(--line);margin-top:40px;">
+    <div style="font-family:'Fraunces',serif;font-size:24px;font-style:italic;">Let's get to work.</div>
+    <div style="color:var(--muted);font-size:13px;margin-top:10px;">— The O'Dark Hour Team</div>
+    <div style="color:var(--muted);font-size:12px;margin-top:20px;">© O'Dark Hour. Updated monthly.</div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

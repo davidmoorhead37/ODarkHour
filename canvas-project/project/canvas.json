@@ -1,0 +1,27 @@
+{
+  "v": 3,
+  "createdOnFiles": {"v": 1, "at": "2026-10-18T00:00:00Z"},
+  "title": "O'Dark Hour — Site Build",
+  "launch": {"view": "canvas"},
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {"x": 0, "y": 0, "w": 1440, "h": 5600, "title": "Home", "expand": "fill", "is_interactive": true},
+    "About.dc.html": {"x": 1520, "y": 0, "w": 1440, "h": 5900, "title": "About", "expand": "fill", "is_interactive": true},
+    "Warfighter.dc.html": {"x": 3040, "y": 0, "w": 1440, "h": 6400, "title": "Warfighter", "expand": "fill", "is_interactive": true},
+    "Peacemaker.dc.html": {"x": 4560, "y": 0, "w": 1440, "h": 7400, "title": "Peacemaker", "expand": "fill", "is_interactive": true},
+    "CrucibleProtocol.dc.html": {"x": 6080, "y": 0, "w": 1440, "h": 7600, "title": "Crucible Protocol", "expand": "fill", "is_interactive": true},
+    "InductionRelaxation.dc.html": {"x": 0, "y": 7720, "w": 1440, "h": 5300, "title": "Instantiation 01 — Induction Relaxation", "expand": "fill", "is_interactive": true},
+    "ScreeningRoomBuild.dc.html": {"x": 1520, "y": 7720, "w": 1440, "h": 4900, "title": "Instantiation 02 — Screening Room Build", "expand": "fill", "is_interactive": true},
+    "ExtractionAwaken.dc.html": {"x": 3040, "y": 7720, "w": 1440, "h": 4000, "title": "Instantiation 03 — Extraction Awaken", "expand": "fill", "is_interactive": true},
+    "GripStrength.dc.html": {"x": 4560, "y": 7720, "w": 1440, "h": 9600, "title": "Instantiation 04 — Grip Strength", "expand": "fill", "is_interactive": true},
+    "Partners.dc.html": {"x": 6080, "y": 7720, "w": 1440, "h": 3300, "title": "Partners", "expand": "fill", "is_interactive": true},
+    "ReadAndWatch.dc.html": {"x": 7600, "y": 7720, "w": 1440, "h": 3700, "title": "Read & Watch", "expand": "fill", "is_interactive": true},
+    "Links.dc.html": {"x": 9120, "y": 7720, "w": 1440, "h": 3000, "title": "Links", "expand": "fill", "is_interactive": true}
+  },
+  "order": ["Main.dc.html", "About.dc.html", "Warfighter.dc.html", "Peacemaker.dc.html", "CrucibleProtocol.dc.html", "InductionRelaxation.dc.html", "ScreeningRoomBuild.dc.html", "ExtractionAwaken.dc.html", "GripStrength.dc.html", "Partners.dc.html", "ReadAndWatch.dc.html", "Links.dc.html"],
+  "notes": {
+    "title": {"x": 0, "y": -300, "text": "O'Dark Hour — Tactical Protocol Site Build", "kind": "title1", "maxW": 9040},
+    "row2": {"x": 0, "y": 7420, "text": "Instantiation Activities, Partners, Read & Watch, Links", "kind": "title1", "maxW": 10560}
+  },
+  "designSystems": []
+}

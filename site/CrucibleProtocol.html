@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O'Dark Hour — Crucible Protocol</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{--bg:#0b0b0a;--panel:#141311;--text:#ece8e1;--muted:#9b958c;--line:rgba(236,232,225,.14);--accent:#7d8a93;--gold:#cf9a46;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Work Sans',sans-serif;}
+  h1,h2,h3{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0;font-weight:600;}
+  a{color:var(--text);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  .kicker{font-family:'Oswald',sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--muted);}
+  .has-dropdown{position:relative;}
+  .dropdown{position:absolute;top:100%;left:0;min-width:230px;background:var(--panel);border:1px solid var(--line);padding:8px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .15s ease,transform .15s ease,visibility .15s;z-index:30;}
+  .has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  .dropdown a{display:block;padding:9px 11px;font-size:13px;border-radius:2px;}
+  .dropdown a:hover{background:rgba(255,255,255,.06);}
+  .dropdown .sub{padding-left:22px;font-size:12px;color:var(--muted);}
+  .card{background:var(--panel);border:1px solid var(--line);}
+  .tag{border:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.08em;}
+  .nav-list{display:flex;gap:17px;list-style:none;margin:0;padding:0;font-size:11.5px;letter-spacing:.05em;align-items:center;white-space:nowrap;}
+  .nav-list .current{color:var(--accent);}
+  .badge-img{display:block;border-radius:50%;}
+  .sub-nav{position:sticky;top:0;z-index:25;background:rgba(11,11,10,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);}
+  .sub-nav a{display:inline-block;padding:14px 0;margin-right:30px;font-size:12px;letter-spacing:.1em;color:var(--muted);}
+  .sub-nav a:hover{color:var(--accent);}
+  .freq{padding:24px;border:1px solid var(--line);}
+  .freq .hz{font-family:'Oswald',sans-serif;font-size:30px;font-weight:700;color:var(--accent);}
+  @media (max-width:1100px){.nav-list{display:none;}}
+  @media (max-width:900px){.freqgrid{grid-template-columns:1fr 1fr !important;}.actgrid{grid-template-columns:1fr 1fr !important;}.sub-nav .sn-inner{overflow-x:auto;}}
+</style>
+
+</head>
+<body>
+<div>
+  <div style="background:#141311;border-bottom:1px solid var(--line);padding:8px 0;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;font-size:12px;letter-spacing:.12em;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+      <span>FREE ACCESS. NO SUBSCRIPTIONS. NO MERCH DROPS.</span>
+      <span>WEST VIRGINIA FACILITY — SUMMER 2027</span>
+    </div>
+  </div>
+
+  <header style="display:flex;align-items:center;justify-content:space-between;padding:16px 32px;max-width:1280px;margin:0 auto;gap:18px;flex-wrap:wrap;">
+    <a href="index.html" style="display:flex;align-items:center;gap:12px;">
+      <img class="badge-img" src="images/cruc-man-final.png" alt="O'Dark Hour emblem" style="width:46px;height:46px;object-fit:cover;">
+      <span style="font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.12em;">O'DARK HOUR</span>
+    </a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html">HOME</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="About.html">ABOUT ▾</a>
+          <div class="dropdown">
+            <a href="Team.html">Team</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Team.html">TEAM ▾</a>
+          <div class="dropdown">
+            <a href="TeamLT.html">LT — Founder &amp; Chief Trainer</a>
+            <a href="TeamDrJW.html">Dr. Jamie Williams</a>
+            <a href="TeamTD.html">TD — Chief Trainer, Security &amp; Tactics</a>
+            <a href="TeamPK.html">PK — Senior Trainer</a>
+            <a href="TeamShanks.html">Shanks — Senior Trainer</a>
+            <a href="TeamB.html">B. — Chief Trainer, Yoga &amp; Running</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Warfighter.html">WARFIGHTER ▾</a>
+          <div class="dropdown">
+            <a href="Warfighter.html#january">January 2026 — Everyone Has An Angel</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Peacemaker.html">PEACEMAKER ▾</a>
+          <div class="dropdown">
+            <a href="Peacemaker.html#november">November 2026 — No Armor Nor Sword</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="CrucibleProtocol.html" class="current">CRUCIBLE PROTOCOL ▾</a>
+          <div class="dropdown">
+            <a href="CrucibleProtocol.html#explained">Crucible Protocol Explained</a>
+            <a href="CrucibleProtocol.html#blink-factor">Blink Factor Explained</a>
+            <a href="CrucibleProtocol.html#binaural-beats">Binaural Beats Explained</a>
+            <a href="CrucibleProtocol.html#instantiation">Instantiation Platform Activities</a>
+            <a class="sub" href="ScreeningRoomBuild.html">Screening Room Activity</a>
+            <a class="sub" href="InductionRelaxation.html">Induction Relaxation Activity</a>
+            <a class="sub" href="ExtractionAwaken.html">Extraction Awaken Activity</a>
+            <a class="sub" href="GripStrength.html">Grip Strength Activity</a>
+            <a class="sub" href="CrucibleProtocol.html#instantiation">Crucible &amp; Blink Fusion Activity</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Partners.html">PARTNERS ▾</a>
+          <div class="dropdown">
+            <a href="Partners.html#eagle-globe-axle">Eagle, Globe &amp; Axle</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="ReadAndWatch.html">READ &amp; WATCH ▾</a>
+          <div class="dropdown">
+            <a href="ReadAndWatch.html#books">Intro Book Links</a>
+            <a href="ReadAndWatch.html#watch">Intro Watch Links</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Links.html">LINKS ▾</a>
+          <div class="dropdown">
+            <a href="Links.html#intro">Intro</a>
+            <a href="Links.html#january">January</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section style="padding:56px 32px 20px;max-width:1280px;margin:0 auto;border-top:1px solid var(--line);text-align:center;">
+    <img src="images/cruc-man-final.png" alt="Crucible Protocol emblem" style="width:140px;height:140px;border-radius:50%;object-fit:cover;margin:0 auto 22px;display:block;box-shadow:0 0 0 1px var(--line),0 24px 60px rgba(0,0,0,.55);">
+    <div class="kicker">The Core</div>
+    <h1 style="font-size:50px;margin-top:14px;">The Crucible Protocol</h1>
+    <p style="color:var(--muted);font-size:15px;max-width:700px;margin:18px auto 0;">Visualization, Breath Work, Neurolinguistic Programming, and a Physical Cue — fused into the BLINK FACTOR, the inflection point where body, mind, and extracorporeal capacity become greater than the sum of their parts.</p>
+  </section>
+
+  <div class="sub-nav" style="margin-top:34px;">
+    <div class="sn-inner" style="max-width:1280px;margin:0 auto;padding:0 32px;">
+      <a href="#explained">PROTOCOL EXPLAINED</a>
+      <a href="#blink-factor">BLINK FACTOR</a>
+      <a href="#binaural-beats">BINAURAL BEATS</a>
+      <a href="#instantiation">INSTANTIATION ACTIVITIES</a>
+    </div>
+  </div>
+
+  <section id="explained" style="padding:70px 32px 10px;max-width:860px;margin:0 auto;">
+    <div class="kicker">01 — Crucible Protocol Explained</div>
+    <h2 style="font-size:32px;margin-top:16px;">Four Techniques. One Closed-Loop System.</h2>
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:22px;">Elite athletes, special operations forces, and high performers across domains share a common insight: peak efficiency is trained as much in the mind and nervous system as in the body. Operating at the apex of performance is not solely the product of physical training; it also depends on the deliberate coordination of mental and physiological processes.</p>
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:16px;">The CRUCIBLE PROTOCOL integrates Visualization, Breath Work for Bio-Energetic Awareness, Neurolinguistic Programming, and Physical Cues for Optimized Peak Performance. These four interlocking and complementary techniques are woven into a single, repeatable routine that primes practitioners for consistent excellence under pressure — together creating a closed-loop system of systems that regulates physiology, sharpens intention, and optimizes performance and vitality.</p>
+
+    <div style="margin-top:40px;">
+      <div class="kicker" style="color:var(--accent);">Visualization</div>
+      <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:12px;">Visualization allows the practitioner to rehearse success in the mind's eye with vivid sensory detail. By mentally executing perfect technique, imagining the feel of successful movements, and experiencing the emotional charge of achievement, one strengthens the neural pathways that govern motor skills — effectively adding "repetition" and "perfect practice" without physical fatigue.</p>
+    </div>
+
+    <div style="margin-top:34px;">
+      <div class="kicker" style="color:var(--accent);">Breathwork</div>
+      <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:12px;">Breathing is the most direct bridge between body and mind and serves as the physiological anchor. Deliberate patterns taught to special operations forces and used by elite athletes alike — box (square or tactical) breathing, diaphragmatic breathing, the 4-7-8 recovery breath — rapidly shift autonomic state. By stimulating the vagus nerve and engaging the parasympathetic system, controlled breathing lowers heart rate, preserves fine motor control, clarifies decision-making, and prevents the sensory tunneling that often accompanies adrenaline surges.</p>
+      <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:14px;">When integrated with visualization, each inhale can be paired with the image of gathering energy or confidence, while each exhale releases tension or doubt and circulates energy and force into specific action. The result is a calmer body that can more fully inhabit mental rehearsal.</p>
+    </div>
+
+    <div style="margin-top:34px;">
+      <div class="kicker" style="color:var(--accent);">Bio Energy, Chi, and Measurable Physiology</div>
+      <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:12px;">Traditional systems describe chi (or qi) as a circulating life force that sustains health when balanced. Science accounts for the measurable side clearly: cells produce ATP through mitochondrial metabolism; nerves and muscles generate ion gradients and action potentials; living tissue emits biophotons as byproducts of redox reactions; and the heart and brain produce detectable electromagnetic fields.</p>
+      <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:14px;">The language of chi and bioenergy remains useful because it encodes empirical observations about posture, breath, attention, and self-regulation. Whether framed in traditional or contemporary terms, the practical value lies in heightened interoceptive awareness and the expansion of vitality that accompanies coherent regulation of body and mind.</p>
+    </div>
+
+    <div style="margin-top:34px;">
+      <div class="kicker" style="color:var(--accent);">Neurolinguistic Programming (NLP)</div>
+      <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:12px;">NLP works at the intersection of neurology, language, and behavior, supplying the linguistic and cognitive framework that shapes internal dialogue — reframing limiting self-talk, anchoring resourceful emotional states, and using precise language patterns to shift self-sabotaging narratives into empowering ones.</p>
+      <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:14px;">A physical cue — a specific grip adjustment, a thumb press, a foot stamp, a brief postural reset — acts as the bridge between internal state and external action. Once the practitioner has visualized success, regulated breathing, and installed empowering language, the kinesthetic cue becomes a reliable trigger that instantly recalls the entire prepared state.</p>
+    </div>
+
+    <div class="card" style="margin-top:40px;padding:34px;">
+      <div class="kicker">Integration</div>
+      <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:14px;">Breath work first stabilizes the autonomic nervous system. With the body regulated, visualization and NLP operate more effectively on cognitive and linguistic layers, encoding new performance patterns. Bioenergetic practices then expand interoceptive awareness and the felt sense of coherent vitality, closing the loop between physiology, psychology, and subjective energy. The combined effect is a sustainable upgrade in resilience, focus, and vibrancy — peak performance without the usual cost of depletion.</p>
+    </div>
+
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:28px;">By integrating this sequence, the CRUCIBLE PROTOCOL produces consistency, reduced performance anxiety, and enhanced access to energetic flow. This flow of external charged energy, taken from outside the body by the breath, is what we constantly refer to as <em>extracorporeal</em> — power that exceeds the physical force your muscular and nervous system are capable of, impelling the mind beyond its normal capacity to drive the body, even after fatigue and exhaustion have set in.</p>
+  </section>
+
+  <section id="blink-factor" style="padding:80px 32px 10px;max-width:860px;margin:0 auto;border-top:1px solid var(--line);">
+    <div class="kicker">02 — Blink Factor Explained</div>
+    <h2 style="font-size:32px;margin-top:16px;">The Inflection Point.</h2>
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:22px;">The BLINK FACTOR in the CRUCIBLE PROTOCOL refers to a Neurolinguistic Programming mental word cue (anchor) coupled with a kinesthetic cue (physical body movement), integrated with VISUALIZATION and BREATHWORK to create an inflection point — a nexus where body, mind, and extracorporeal capabilities fuse and become greater than the sum of their parts. A number of concepts support this "sum greater" philosophy:</p>
+
+    <div class="actgrid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px;">
+      <div class="card" style="padding:20px;">
+        <div class="kicker" style="color:var(--accent);">Synergy</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:10px;">The interaction of two or more parts producing an effect greater than the sum of their individual effects.</p>
+      </div>
+      <div class="card" style="padding:20px;">
+        <div class="kicker" style="color:var(--accent);">Gestalt</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:10px;">An organized whole perceived as more than the sum of its parts, rooted in Gestalt Psychology.</p>
+      </div>
+      <div class="card" style="padding:20px;">
+        <div class="kicker" style="color:var(--accent);">Emergence</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:10px;">Complex entities and patterns arising from simple interactions, creating properties not found in the parts.</p>
+      </div>
+      <div class="card" style="padding:20px;">
+        <div class="kicker" style="color:var(--accent);">Holism</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:10px;">Parts of a whole in such intimate interconnection that they cannot be understood apart from it.</p>
+      </div>
+    </div>
+
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:34px;">In order to find a means of creating a mental image for that instant when the sum parts fuse, the O'DARK HOUR team came up with the analogy of what is known as the "blink" in gold assaying.</p>
+
+    <div class="card" style="margin-top:26px;padding:0;overflow:hidden;display:flex;flex-wrap:wrap;">
+      <img src="images/gold.jpg" alt="Anchor your courage" style="flex:1 1 280px;width:100%;max-height:360px;object-fit:cover;object-position:center 15%;display:block;">
+      <div style="flex:2 1 400px;padding:36px;">
+        <p style="color:var(--muted);font-size:14px;line-height:1.8;margin:0;">Imagine watching a small drop of pure gold melt into a glowing orange liquid. As it cools, the glow slowly fades from bright yellow to a softer red. Then, in an instant, the drop suddenly brightens again — almost as if it winked or blinked — before finally cooling into solid metal. This little flash is real, and it happens for a surprisingly simple reason.</p>
+        <p style="color:var(--muted);font-size:14px;line-height:1.8;margin-top:14px;">Gold melts at about 1,064°C. When the liquid cools, it doesn't always freeze right away — sometimes it keeps getting colder while remaining liquid, a state called supercooling. Without something to "start" the freezing process, the gold just keeps cooling and dimming. Eventually, something triggers the freezing. The liquid gold suddenly turns solid, releasing a burst of stored heat that warms the drop back up for a moment — and because hotter objects glow more brightly, the drop flashes brighter right before our eyes.</p>
+      </div>
+    </div>
+
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:26px;">This sudden brightening is sometimes called the "blick" or "blink." Old-time gold assayers watched for it as a sign that their tiny bead of gold had finally solidified — a reminder that even the most ordinary-looking processes can hide a surprising little moment of beauty.</p>
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:16px;">What does this have to do with the CRUCIBLE PROTOCOL? The ordinary processes of visualizing, breathing, creating words from our thoughts, and taking physical cues from our body can be integrated into an elegant and accessible mechanism by which the practitioner summons incredible energy, force, and vitality to shatter limiting beliefs and past performance boundaries.</p>
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:16px;">The word "mettle" comes from the Old English <em>metel</em>, meaning a person's ability to cope with difficulties or persevere. Historically, "mettle" and "metal" were used interchangeably, but by the 18th century "mettle" became associated with personal character, while "metal" referred to the physical substance. Pure or nearly pure metal shows a clear, strong blink — assayers use its appearance as visual confirmation that the gold bead is free of the impurities being driven off.</p>
+
+    <div class="card" style="margin-top:30px;padding:34px;border-left:3px solid var(--accent);">
+      <p style="font-size:16px;line-height:1.7;margin:0;color:var(--text);">The BLINK FACTOR within the CRUCIBLE PROTOCOL is the anchor and kinesthetic cue to instantiate one's complete and total vibrancy, vitality, and fortitude at levels beyond what they could previously achieve.</p>
+    </div>
+  </section>
+
+  <section id="binaural-beats" style="padding:80px 32px 10px;max-width:860px;margin:0 auto;border-top:1px solid var(--line);">
+    <div class="kicker">03 — Binaural Beats Explained</div>
+    <h2 style="font-size:32px;margin-top:16px;">The Sound Beneath The Session.</h2>
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:22px;">The audio recordings for each INSTANTIATION ACTIVITY include guided voice-over to lead you through visualization, breathwork, and energy circulation. In later activities, the guided voice-over will also lead you through the anchor and kinesthetic cues associated with NLP. In all of the audio recordings there are underlying Binaural Beats.</p>
+
+    <div style="margin-top:36px;">
+      <div class="kicker">A Brief History</div>
+      <div style="margin-top:16px;display:flex;flex-direction:column;gap:14px;">
+        <div class="card" style="padding:20px 24px;display:flex;gap:18px;flex-wrap:wrap;">
+          <div style="font-family:'Oswald',sans-serif;font-weight:700;color:var(--accent);min-width:80px;">1839</div>
+          <p style="font-size:14px;color:var(--muted);line-height:1.6;margin:0;">Discovery — Heinrich Wilhelm Dove found that playing two slightly different pure-tone frequencies into each ear caused the brain to perceive a single, illusory third "beat" frequency.</p>
+        </div>
+        <div class="card" style="padding:20px 24px;display:flex;gap:18px;flex-wrap:wrap;">
+          <div style="font-family:'Oswald',sans-serif;font-weight:700;color:var(--accent);min-width:80px;">1973</div>
+          <p style="font-size:14px;color:var(--muted);line-height:1.6;margin:0;">Scientific Revitalization — biophysicist Dr. Gerald Oster published "Auditory beats in the brain" in Scientific American, bringing the phenomenon into serious neurological research.</p>
+        </div>
+        <div class="card" style="padding:20px 24px;display:flex;gap:18px;flex-wrap:wrap;">
+          <div style="font-family:'Oswald',sans-serif;font-weight:700;color:var(--accent);min-width:80px;">EARLY<br>1970s</div>
+          <p style="font-size:14px;color:var(--muted);line-height:1.6;margin:0;">Commercialization &amp; Hemi-Sync — Robert Monroe (founder of The Monroe Institute) patented Hemi-Sync, later perfected by the DoD and Intelligence Community for Remote Viewing in Operation Stargate.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:40px;">
+      <div class="kicker">Core Applications &amp; Frequencies</div>
+      <div class="freqgrid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px;">
+        <div class="freq">
+          <div class="hz">1–4</div>
+          <div class="kicker" style="margin-top:4px;">Hz · Delta</div>
+          <p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:10px;">Slow-wave rest, sleep onset, deep physical rejuvenation.</p>
+        </div>
+        <div class="freq">
+          <div class="hz">4–8</div>
+          <div class="kicker" style="margin-top:4px;">Hz · Theta</div>
+          <p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:10px;">Meditation and mindfulness — calm, lowered cortisol, creative flow.</p>
+        </div>
+        <div class="freq">
+          <div class="hz">8–14</div>
+          <div class="kicker" style="margin-top:4px;">Hz · Alpha</div>
+          <p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:10px;">Pre-performance relaxation — reduced anxiety, relaxed alertness.</p>
+        </div>
+        <div class="freq">
+          <div class="hz">14–100</div>
+          <div class="kicker" style="margin-top:4px;">Hz · Beta / Gamma</div>
+          <p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:10px;">Sustained attention, comprehension, high-level cognition.</p>
+        </div>
+      </div>
+    </div>
+
+    <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:34px;">The Binaural Beats embedded within the music and guided voice-over in O'Dark Hour and CRUCIBLE PROTOCOL activity audio files are purpose-designed and created at frequencies that promote Wellness &amp; Productivity, Advanced Entrainment Tech, and Optimized Behavioral Patterns — specifically in the context of fitness, vibrancy, and vitality.</p>
+  </section>
+
+  <section id="instantiation" style="padding:80px 32px 20px;max-width:1280px;margin:0 auto;border-top:1px solid var(--line);">
+    <div style="max-width:860px;margin:0 auto;">
+      <div class="kicker">04 — Instantiation Platform Activities</div>
+      <h2 style="font-size:32px;margin-top:16px;">The Baseline, Built In Five Stages.</h2>
+      <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:22px;">We already know the core insight shared by elite athletes, special operators, and high performers: peak efficiency is trained as much in the mind and nervous system as in the body. These activities give you the repeatable process for fusing visualization, breathwork, NLP, and the physical cue into one closed loop.</p>
+      <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-top:14px;">Read each activity fully first. Then find a quiet space and use the accompanying audio — with binaural beats — via headphones for best effect. This is the essential baseline and groundwork for everything else: practice it for at least two weeks before moving on to the archived monthly works.</p>
+    </div>
+
+    <div class="actgrid" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:42px;">
+      <a href="InductionRelaxation.html" class="card" style="display:block;padding:24px;">
+        <div class="kicker" style="color:var(--accent);">01</div>
+        <h3 style="font-size:16px;margin-top:10px;line-height:1.3;">Induction Relaxation Activity</h3>
+        <p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:10px;">A guided progressive relaxation that settles the body and opens the "no-mind" space where the screening room will be built.</p>
+        <span class="tag" style="display:inline-block;margin-top:14px;padding:4px 9px;">READY</span>
+      </a>
+      <a href="ScreeningRoomBuild.html" class="card" style="display:block;padding:24px;">
+        <div class="kicker" style="color:var(--accent);">02</div>
+        <h3 style="font-size:16px;margin-top:10px;line-height:1.3;">Screening Room Build Activity</h3>
+        <p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:10px;">Construct your private mental sanctuary — shelter, seating, screen, a door only you can open — the baseline platform for every rehearsal to come.</p>
+        <span class="tag" style="display:inline-block;margin-top:14px;padding:4px 9px;">READY</span>
+      </a>
+      <a href="ExtractionAwaken.html" class="card" style="display:block;padding:24px;">
+        <div class="kicker" style="color:var(--accent);">03</div>
+        <h3 style="font-size:16px;margin-top:10px;line-height:1.3;">Extraction Awaken Activity</h3>
+        <p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:10px;">Charged blue light rises through the body in four counted steps, returning you to waking awareness energized rather than groggy.</p>
+        <span class="tag" style="display:inline-block;margin-top:14px;padding:4px 9px;">READY</span>
+      </a>
+      <a href="GripStrength.html" class="card" style="display:block;padding:24px;">
+        <div class="kicker" style="color:var(--accent);">04</div>
+        <h3 style="font-size:16px;margin-top:10px;line-height:1.3;">Grip Strength Activity</h3>
+        <p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:10px;">Breath, visualization, and a progressive grip test fused with the first real anchoring of the BLINK FACTOR cue.</p>
+        <span class="tag" style="display:inline-block;margin-top:14px;padding:4px 9px;">READY</span>
+      </a>
+      <div class="card" style="padding:24px;opacity:.6;">
+        <div class="kicker" style="color:var(--muted);">05</div>
+        <h3 style="font-size:16px;margin-top:10px;line-height:1.3;">Crucible &amp; Blink Fusion Activity</h3>
+        <p style="font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:10px;">Script and audio in development.</p>
+        <span class="tag" style="display:inline-block;margin-top:14px;padding:4px 9px;">COMING SOON</span>
+      </div>
+    </div>
+    <p style="color:var(--muted);font-size:13px;text-align:center;margin-top:30px;">Full guided scripts for each activity will live on their own page — this is the index.</p>
+  </section>
+
+  <section style="padding:10px 32px 30px;max-width:1280px;margin:0 auto;">
+    <p style="font-size:12px;color:var(--muted);line-height:1.6;border-top:1px solid var(--line);padding-top:24px;margin:0;">Important note: we are not religious or spiritual counselors, medical doctors, mental-health professionals, or life coaches. If you are facing challenges in those areas, please seek a qualified professional.</p>
+  </section>
+
+  <footer style="padding:50px 32px 60px;max-width:1280px;margin:40px auto 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end;">
+    <div>
+      <div style="font-family:'Oswald',sans-serif;font-size:22px;letter-spacing:.1em;">LET'S GET TO WORK.</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:8px;">— The O'Dark Hour Team</div>
+    </div>
+    <div style="color:var(--muted);font-size:12px;">© O'Dark Hour. Updated monthly.</div>
+  </footer>
+</div>
+</body>
+</html>
