@@ -6,24 +6,25 @@ const OUT = __dirname;
 
 const files = [
   'Main.dc.html', 'ComingSoon.dc.html', 'About.dc.html', 'Team.dc.html',
-  'TeamLT.dc.html', 'TeamDrJW.dc.html', 'TeamTD.dc.html', 'TeamPK.dc.html', 'TeamShanks.dc.html', 'TeamB.dc.html',
+  'TeamLT.dc.html', 'TeamDrJW.dc.html', 'TeamTD.dc.html', 'TeamPK.dc.html', 'TeamShanks.dc.html', 'TeamB.dc.html', 'TeamZ.dc.html',
   'Warfighter.dc.html', 'Peacemaker.dc.html',
-  'CrucibleProtocol.dc.html', 'InductionRelaxation.dc.html', 'ScreeningRoomBuild.dc.html',
+  'CrucibleProtocol.dc.html', 'BoxBreathing.dc.html', 'InductionRelaxation.dc.html', 'ScreeningRoomBuild.dc.html',
   'ExtractionAwaken.dc.html', 'GripStrength.dc.html', 'Partners.dc.html', 'ReadAndWatch.dc.html', 'Links.dc.html'
 ];
 
 const blobMap = {
   '/_blob/716a2de9553dd66c0404a180968c1fcd': 'images/cruc-man-final.png',
-  '/_blob/ced25d36eb14f84076050ae66baba265': 'images/lt-intro-card.png',
+  '/_blob/ced25d36eb14f84076050ae66baba265': 'images/lt-intro-card.jpg',
   '/_blob/9f35f39bee9fa88b1014a6b25102405d': 'images/everyone-has-an-angel.png',
   '/_blob/a3032b6b983b755ab58e418f5ee8bed8': 'images/no-armor-nor-sword.png',
   '/_blob/eeef73dda44590e0974491994eb58f1a': 'images/gold.jpg',
   '/_blob/b81d04c28e4d54fe8cb985a276f44eff': 'images/parents-and-breathing.png',
-  '/_blob/cbe58bd0b23fe4b25beb9ead94af37fd': 'images/drjw-card.png',
-  '/_blob/20b59d9cf846e1584a03bfbd6d7b612b': 'images/td-card.png',
-  '/_blob/db9f6a15df56b8f6fdcdda1e1fb8dbc6': 'images/pk-card.png',
-  '/_blob/b22b53d1e7b26a409297cbff1e97cde0': 'images/shanks-card.png',
-  '/_blob/27344382251b2f822d0ed259896cb474': 'images/b-card.png',
+  '/_blob/cbe58bd0b23fe4b25beb9ead94af37fd': 'images/drjw-card.jpg',
+  '/_blob/20b59d9cf846e1584a03bfbd6d7b612b': 'images/td-card.jpg',
+  '/_blob/db9f6a15df56b8f6fdcdda1e1fb8dbc6': 'images/pk-card.jpg',
+  '/_blob/b22b53d1e7b26a409297cbff1e97cde0': 'images/shanks-card.jpg',
+  '/_blob/27344382251b2f822d0ed259896cb474': 'images/b-card.jpg',
+  '/_blob/35b986c24ef7a2672a55fe8399c39d26': 'images/z-card.jpg',
   '/_blob/0af0d88ce82ff3f358512993ef10d40f': 'video/odh-knight.mp4',
   '/_blob/848f75022f0a9fa74cc85463a8e805da': 'images/woman-relaxation.png',
   '/_blob/b6f3e3c7f02cd63cf16b78a04f1bc92e': 'video/woman-relaxation.mp4',

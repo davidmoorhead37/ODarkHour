@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O'Dark Hour — Team — Z</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{--bg:#0b0b0a;--panel:#141311;--text:#ece8e1;--muted:#9b958c;--line:rgba(236,232,225,.14);--accent:#7d8a93;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Work Sans',sans-serif;}
+  h1,h2,h3{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0;font-weight:600;}
+  a{color:var(--text);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  .kicker{font-family:'Oswald',sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--muted);}
+  .has-dropdown{position:relative;}
+  .dropdown{position:absolute;top:100%;left:0;min-width:230px;background:var(--panel);border:1px solid var(--line);padding:8px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .15s ease,transform .15s ease,visibility .15s;z-index:30;}
+  .has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  .dropdown a{display:block;padding:9px 11px;font-size:13px;border-radius:2px;}
+  .dropdown a:hover{background:rgba(255,255,255,.06);}
+  .dropdown .sub{padding-left:22px;font-size:12px;color:var(--muted);}
+  .card{background:var(--panel);border:1px solid var(--line);}
+  .tag{border:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.08em;}
+  .nav-list{display:flex;gap:17px;list-style:none;margin:0;padding:0;font-size:11.5px;letter-spacing:.05em;align-items:center;white-space:nowrap;}
+  .nav-list .current{color:var(--accent);}
+  .badge-img{display:block;border-radius:50%;}
+  @media (max-width:1100px){.nav-list{display:none;}}
+</style>
+
+</head>
+<body>
+<div>
+  <div style="background:#141311;border-bottom:1px solid var(--line);padding:8px 0;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;font-size:12px;letter-spacing:.12em;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+      <span>FREE ACCESS. NO SUBSCRIPTIONS. NO MERCH DROPS.</span>
+      <span>WEST VIRGINIA FACILITY — SUMMER 2027</span>
+    </div>
+  </div>
+
+  <header style="display:flex;align-items:center;justify-content:space-between;padding:16px 32px;max-width:1280px;margin:0 auto;gap:18px;flex-wrap:wrap;">
+    <a href="index.html" style="display:flex;align-items:center;gap:12px;">
+      <img class="badge-img" src="images/cruc-man-final.png" alt="O'Dark Hour emblem" style="width:46px;height:46px;object-fit:cover;">
+      <span style="font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.12em;">O'DARK HOUR</span>
+    </a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html">HOME</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="About.html">ABOUT ▾</a>
+          <div class="dropdown">
+            <a href="Team.html">Team</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Team.html">TEAM ▾</a>
+          <div class="dropdown">
+            <a href="TeamLT.html">LT — Founder &amp; Chief Trainer</a>
+            <a href="TeamDrJW.html">Dr. Jamie Williams</a>
+            <a href="TeamTD.html">TD — Chief Trainer, Security &amp; Tactics</a>
+            <a href="TeamPK.html">PK — Senior Trainer</a>
+            <a href="TeamShanks.html">Shanks — Senior Trainer</a>
+            <a href="TeamB.html">B. — Chief Trainer, Yoga &amp; Running</a>
+            <a href="TeamZ.html">Z — Senior Trainer</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Warfighter.html">WARFIGHTER ▾</a>
+          <div class="dropdown">
+            <a href="Warfighter.html#january">January 2026 — Everyone Has An Angel</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Peacemaker.html">PEACEMAKER ▾</a>
+          <div class="dropdown">
+            <a href="Peacemaker.html#november">November 2026 — No Armor Nor Sword</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="CrucibleProtocol.html">CRUCIBLE PROTOCOL ▾</a>
+          <div class="dropdown">
+            <a href="CrucibleProtocol.html#explained">Crucible Protocol Explained</a>
+            <a href="CrucibleProtocol.html#blink-factor">Blink Factor Explained</a>
+            <a href="CrucibleProtocol.html#binaural-beats">Binaural Beats Explained</a>
+            <a href="CrucibleProtocol.html#instantiation">Instantiation Platform Activities</a>
+            <a class="sub" href="BoxBreathing.html">Box Breathing Activity</a>
+            <a class="sub" href="ScreeningRoomBuild.html">Screening Room Activity</a>
+            <a class="sub" href="InductionRelaxation.html">Induction Relaxation Activity</a>
+            <a class="sub" href="ExtractionAwaken.html">Extraction Awaken Activity</a>
+            <a class="sub" href="GripStrength.html">Grip Strength Activity</a>
+            <a class="sub" href="CrucibleProtocol.html#instantiation">Crucible &amp; Blink Fusion Activity</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Partners.html">PARTNERS ▾</a>
+          <div class="dropdown">
+            <a href="Partners.html#eagle-globe-axle">Eagle, Globe &amp; Axle</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="ReadAndWatch.html">READ &amp; WATCH ▾</a>
+          <div class="dropdown">
+            <a href="ReadAndWatch.html#books">Intro Book Links</a>
+            <a href="ReadAndWatch.html#watch">Intro Watch Links</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Links.html">LINKS ▾</a>
+          <div class="dropdown">
+            <a href="Links.html#intro">Intro</a>
+            <a href="Links.html#january">January</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section style="padding:30px 32px 0;max-width:1280px;margin:0 auto;border-top:1px solid var(--line);">
+    <a href="Team.html" style="font-size:12px;letter-spacing:.1em;color:var(--muted);">← BACK TO TEAM</a>
+  </section>
+
+  <section style="padding:20px 32px 50px;max-width:1280px;margin:0 auto;">
+    <div class="card" style="overflow:hidden;display:flex;flex-wrap:wrap;">
+      <img src="images/z-card.jpg" alt="Z — Senior Trainer" style="flex:1 1 420px;width:100%;max-height:420px;object-fit:cover;display:block;">
+      <div style="flex:1 1 420px;padding:40px;">
+        <div class="kicker">Senior Trainer</div>
+        <h1 style="font-size:30px;margin-top:10px;">"Z"</h1>
+        <p style="color:var(--muted);font-size:14px;margin-top:6px;">Nutrition, Supplementation &amp; Biohacking</p>
+
+        <div class="kicker" style="font-size:10.5px;margin-top:22px;">Professional Background</div>
+        <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px;">After nearly a decade serving in the Naval Special Warfare Community, where physical and mental fitness are an imperative, Z turned his focus to Sports Nutrition, working in an Executive Advisory and Product Development capacity for top-tier supplement companies like REDCON1 and Lineage Provisions.</p>
+        <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px;">He is a Magna Cum Laude (3.9 GPA) graduate of the University of Charleston, WV with a Bachelor of Science in Organizational Leadership. His Government experience includes leading cross-functional teams to develop strategies and supporting tactics for driving innovation and successful collaboration. He has also designed and led 75 courses of instruction, and provided expert analysis, authoring over 500 strategically influential reports for U.S. Government stakeholders and decision makers.</p>
+        <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px;">As a corporate leader and professional, Z has managed legal projects and established protocols to maintain compliance for wholesale exports across Europe, South America, Asia, and the Middle East, and managed the reorganization of e-commerce teams, including expansion into Japan across both wholesale and direct-to-consumer channels.</p>
+        <p style="color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px;">Z is a Senior Trainer with O'Dark Hour, contributing to both the Vitality and Personal Defensive Tactics / Crisis &amp; Emergency Management curriculums.</p>
+
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;">
+          <span class="tag" style="padding:6px 10px;font-size:11px;">NAVAL SPECIAL WARFARE VETERAN</span>
+          <span class="tag" style="padding:6px 10px;font-size:11px;">SPORTS NUTRITION</span>
+          <span class="tag" style="padding:6px 10px;font-size:11px;">SUPPLEMENT FORMULATION</span>
+          <span class="tag" style="padding:6px 10px;font-size:11px;">BIOHACKING</span>
+          <span class="tag" style="padding:6px 10px;font-size:11px;">ORGANIZATIONAL LEADERSHIP</span>
+        </div>
+        <blockquote style="border-left:3px solid var(--accent);padding-left:18px;margin:22px 0 0;font-size:14px;line-height:1.7;font-style:italic;color:var(--text);">"I maneuvered from a position in which physical fitness and mental fortitude are critical to mission accomplishment and literal survival, to an environment where the science of food, nutritional supplementation, hormones, and peptides are all significant supporting components of the health and vitality required to get the tough jobs done. This opportunity to impart my experience and learned skills, as a member of the O'Dark Hour Team, while bringing esoteric and unique practices to a broader audience, is an honor. I am looking forward to investing time and energy towards creating a platform that springboards participants into progress with all the tools they need for high achievement."</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <footer style="padding:40px 32px 60px;max-width:1280px;margin:0 auto;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end;">
+    <div>
+      <div style="font-family:'Oswald',sans-serif;font-size:22px;letter-spacing:.1em;">LET'S GET TO WORK.</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:8px;">— The O'Dark Hour Team</div>
+    </div>
+    <div style="color:var(--muted);font-size:12px;">© O'Dark Hour. Updated monthly.</div>
+  </footer>
+</div>
+</body>
+</html>

@@ -50,6 +50,11 @@
     "file": "team-b.html"
   },
   {
+    "slug": "team-z",
+    "title": "O'Dark Hour — Team — Z",
+    "file": "team-z.html"
+  },
+  {
     "slug": "warfighter",
     "title": "O'Dark Hour — Warfighter",
     "file": "warfighter.html"
@@ -63,6 +68,11 @@
     "slug": "crucible-protocol",
     "title": "O'Dark Hour — Crucible Protocol",
     "file": "crucible-protocol.html"
+  },
+  {
+    "slug": "box-breathing",
+    "title": "O'Dark Hour — Box Breathing Activity",
+    "file": "box-breathing.html"
   },
   {
     "slug": "induction-relaxation",

@@ -22,6 +22,8 @@
   .count{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0;}
   .count span{font-family:'Oswald',sans-serif;font-weight:700;font-size:15px;color:var(--accent);border:1px solid var(--line);padding:8px 14px;}
   .cue{margin:30px 0;padding:28px 30px;border:1px solid var(--accent);background:rgba(125,138,147,.07);}
+  .pager{display:flex;gap:16px;flex-wrap:wrap;}
+  .pager > a,.pager > div{flex:1 1 300px;}
   @media (max-width:1100px){.nav-list{display:none;}}
 </style>
 
@@ -57,6 +59,7 @@
             <a href="/team-pk/">PK — Senior Trainer</a>
             <a href="/team-shanks/">Shanks — Senior Trainer</a>
             <a href="/team-b/">B. — Chief Trainer, Yoga &amp; Running</a>
+            <a href="/team-z/">Z — Senior Trainer</a>
           </div>
         </li>
         <li class="has-dropdown" tabindex="0">
@@ -78,7 +81,8 @@
             <a href="/crucible-protocol/#blink-factor">Blink Factor Explained</a>
             <a href="/crucible-protocol/#binaural-beats">Binaural Beats Explained</a>
             <a href="/crucible-protocol/#instantiation">Instantiation Platform Activities</a>
-            <a class="sub" href="/induction-relaxation/">Screening Room Activity</a>
+            <a class="sub" href="/box-breathing/">Box Breathing Activity</a>
+            <a class="sub" href="/screening-room-build/">Screening Room Activity</a>
             <a class="sub" href="/induction-relaxation/">Induction Relaxation Activity</a>
             <a class="sub" href="/extraction-awaken/">Extraction Awaken Activity</a>
             <a class="sub" href="/grip-strength/">Grip Strength Activity</a>
@@ -179,13 +183,16 @@
   </section>
 
   <section style="padding:30px 32px 70px;max-width:760px;margin:0 auto;">
-    <a href="/screening-room-build/" class="card" style="display:block;padding:30px 32px;text-decoration:none;">
-      <div class="kicker">Next — Activity 02 of 05</div>
-      <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px;gap:20px;">
-        <h3 style="font-size:24px;">Screening Room Build Activity</h3>
-        <span style="font-size:22px;color:var(--accent);">→</span>
-      </div>
-    </a>
+    <div class="pager">
+      <a href="/box-breathing/" class="card" style="display:block;padding:24px 26px;">
+        <div class="kicker">← Previous — Primer</div>
+        <h3 style="font-size:18px;margin-top:10px;">Box Breathing Activity</h3>
+      </a>
+      <a href="/screening-room-build/" class="card" style="display:block;padding:24px 26px;text-align:right;">
+        <div class="kicker">Next — Activity 02 of 05 →</div>
+        <h3 style="font-size:18px;margin-top:10px;">Screening Room Build Activity</h3>
+      </a>
+    </div>
   </section>
 
   <section style="padding:10px 32px 30px;max-width:1280px;margin:0 auto;">
