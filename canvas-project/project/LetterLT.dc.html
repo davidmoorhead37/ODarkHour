@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>O'Dark Hour — Letters — LT</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{--bg:#0b0b0a;--panel:#141311;--text:#ece8e1;--muted:#9b958c;--line:rgba(236,232,225,.14);--accent:#7d8a93;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Work Sans',sans-serif;}
+  h1,h2,h3{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0;font-weight:600;}
+  a{color:var(--text);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  .kicker{font-family:'Oswald',sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--muted);}
+  .has-dropdown{position:relative;}
+  .dropdown{position:absolute;top:100%;left:0;min-width:230px;background:var(--panel);border:1px solid var(--line);padding:8px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .15s ease,transform .15s ease,visibility .15s;z-index:30;}
+  .has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0);}
+  .dropdown a{display:block;padding:9px 11px;font-size:13px;border-radius:2px;}
+  .dropdown a:hover{background:rgba(255,255,255,.06);}
+  .dropdown .sub{padding-left:22px;font-size:12px;color:var(--muted);}
+  .card{background:var(--panel);border:1px solid var(--line);}
+  .tag{border:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.08em;}
+  .nav-list{display:flex;gap:17px;list-style:none;margin:0;padding:0;font-size:11.5px;letter-spacing:.05em;align-items:center;white-space:nowrap;}
+  .nav-list .current{color:var(--accent);}
+  .badge-img{display:block;border-radius:50%;}
+  .letter p{color:var(--muted);font-size:15px;line-height:1.85;margin-top:18px;}
+  .letter blockquote{border-left:3px solid var(--accent);padding-left:22px;margin:30px 0;font-size:16px;line-height:1.8;font-style:italic;color:var(--text);}
+  @media (max-width:1100px){.nav-list{display:none;}}
+</style>
+</helmet>
+<div>
+  <div style="background:#141311;border-bottom:1px solid var(--line);padding:8px 0;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;font-size:12px;letter-spacing:.12em;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+      <span>FREE ACCESS. NO SUBSCRIPTIONS. NO MERCH DROPS.</span>
+      <span>WEST VIRGINIA FACILITY — SUMMER 2027</span>
+    </div>
+  </div>
+
+  <header style="display:flex;align-items:center;justify-content:space-between;padding:16px 32px;max-width:1280px;margin:0 auto;gap:18px;flex-wrap:wrap;">
+    <a href="Main.dc.html" style="display:flex;align-items:center;gap:12px;">
+      <img class="badge-img" src="/_blob/716a2de9553dd66c0404a180968c1fcd" alt="O'Dark Hour emblem" style="width:46px;height:46px;object-fit:cover;">
+      <span style="font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.12em;">O'DARK HOUR</span>
+    </a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="Main.dc.html">HOME</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="About.dc.html">ABOUT ▾</a>
+          <div class="dropdown">
+            <a href="Team.dc.html">Team</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Team.dc.html">TEAM ▾</a>
+          <div class="dropdown">
+            <a href="TeamLT.dc.html">LT — Founder &amp; Chief Trainer</a>
+            <a href="TeamDrJW.dc.html">Dr. Jamie Williams</a>
+            <a href="TeamTD.dc.html">TD — Chief Trainer, Security &amp; Tactics</a>
+            <a href="TeamPK.dc.html">PK — Senior Trainer</a>
+            <a href="TeamShanks.dc.html">Shanks — Senior Trainer</a>
+            <a href="TeamB.dc.html">B. — Chief Trainer, Yoga &amp; Running</a>
+            <a href="TeamZ.dc.html">Z — Senior Trainer</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="LetterLT.dc.html" class="current">LETTERS ▾</a>
+          <div class="dropdown">
+            <a href="LetterLT.dc.html">LT — Founder's Letter</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Warfighter.dc.html">WARFIGHTER ▾</a>
+          <div class="dropdown">
+            <a href="Warfighter.dc.html#january">January 2026 — Everyone Has An Angel</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Peacemaker.dc.html">PEACEMAKER ▾</a>
+          <div class="dropdown">
+            <a href="Peacemaker.dc.html#november">November 2026 — No Armor Nor Sword</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="CrucibleProtocol.dc.html">CRUCIBLE PROTOCOL ▾</a>
+          <div class="dropdown">
+            <a href="CrucibleProtocol.dc.html#explained">Crucible Protocol Explained</a>
+            <a href="CrucibleProtocol.dc.html#blink-factor">Blink Factor Explained</a>
+            <a href="CrucibleProtocol.dc.html#binaural-beats">Binaural Beats Explained</a>
+            <a href="CrucibleProtocol.dc.html#instantiation">Instantiation Platform Activities</a>
+            <a class="sub" href="BoxBreathing.dc.html">Box Breathing Activity</a>
+            <a class="sub" href="ScreeningRoomBuild.dc.html">Screening Room Activity</a>
+            <a class="sub" href="InductionRelaxation.dc.html">Induction Relaxation Activity</a>
+            <a class="sub" href="ExtractionAwaken.dc.html">Extraction Awaken Activity</a>
+            <a class="sub" href="GripStrength.dc.html">Grip Strength Activity</a>
+            <a class="sub" href="CrucibleProtocol.dc.html#instantiation">Crucible &amp; Blink Fusion Activity</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Partners.dc.html">PARTNERS ▾</a>
+          <div class="dropdown">
+            <a href="Partners.dc.html#eagle-globe-axle">Eagle, Globe &amp; Axle</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="ReadAndWatch.dc.html">READ &amp; WATCH ▾</a>
+          <div class="dropdown">
+            <a href="ReadAndWatch.dc.html#books">Intro Book Links</a>
+            <a href="ReadAndWatch.dc.html#watch">Intro Watch Links</a>
+          </div>
+        </li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="Links.dc.html">LINKS ▾</a>
+          <div class="dropdown">
+            <a href="Links.dc.html#intro">Intro</a>
+            <a href="Links.dc.html#january">January</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section style="padding:50px 32px 0;max-width:860px;margin:0 auto;border-top:1px solid var(--line);">
+    <div class="kicker">Letters From The ODH Team</div>
+    <h1 style="font-size:46px;margin-top:16px;">A Letter From LT</h1>
+    <div style="display:flex;align-items:center;gap:14px;margin-top:22px;">
+      <img src="/_blob/ced25d36eb14f84076050ae66baba265" alt="LT — Founder, Lead Curator, and Chief Trainer" style="width:56px;height:56px;border-radius:50%;object-fit:cover;">
+      <div>
+        <div style="font-size:15px;">"LT"</div>
+        <div style="color:var(--muted);font-size:12.5px;">Founder, Lead Curator &amp; Chief Trainer</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="letter" style="padding:40px 32px 70px;max-width:860px;margin:0 auto;">
+    <p>Good day, and welcome to O' Dark Hour. As Founder, Lead Curator, and Chief Trainer, I'm pleased to introduce you to our body of work.</p>
+    <p>Over nearly four decades supporting Defense, Intelligence, Law Enforcement, and Diplomacy mission objectives, I spent years traveling while simultaneously investing time into an avocation for studying, and teaching in the fields of health, fitness, mental preparedness, warrior mindset, and vitality. This website is the curated archive of those travels and that learning. It is also only the beginning. The collective knowledge of our team, and their commitment to hands-on training weekends at our West Virginia facility, opening mid to late 2027, are what fulfill our mission: to foster heightened vibrance and vitality for the guests we host.</p>
+    <p>Our programs draw on neuro-linguistic programming, hypnosis, guided visualization, breath work, and binaural beats to align body and mind for peak performance. We also cover nutrition, supplementation, and biohacking, and we will test your physical and mental limits so that you can move past them with new confidence. Upon request we have even added content along the lines of Personal Security &amp; Defense Tactics / Emergency &amp; Crisis Management to the curriculum.</p>
+
+    <div class="card" style="margin-top:34px;padding:34px;">
+      <div class="kicker">Three Overarching Principles</div>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:20px;">
+        <div>
+          <div class="kicker" style="color:var(--accent);">01</div>
+          <p style="margin-top:8px;font-size:14px;line-height:1.7;">Habitual mental rehearsal in a deep state of focus.</p>
+        </div>
+        <div>
+          <div class="kicker" style="color:var(--accent);">02</div>
+          <p style="margin-top:8px;font-size:14px;line-height:1.7;">Controlling intention to spawn peak performance.</p>
+        </div>
+        <div>
+          <div class="kicker" style="color:var(--accent);">03</div>
+          <p style="margin-top:8px;font-size:14px;line-height:1.7;">Controlling belief to trigger transformation.</p>
+        </div>
+      </div>
+    </div>
+
+    <blockquote>"If you believe what you have always believed, you will think what you have always thought. If you think what you have always thought, you will say what you have always said. If you say what you have always said, you will do what you have always done. When you do as you've always done you will get what you have always gotten." Thus, to change your results, you must start by changing your beliefs.</blockquote>
+
+    <p>Hacks will not do the trick. Creatine, crunches, Hormone Replacement Therapy, peptides, nor pull-ups are the "silver bullet" that gets you "there". All of them have their elemental place in our programs, but none is a work around nor cheat code. Without daily habit, a clear focused intention, and authentic belief that you will achieve pinnacle performance, their presence alone will not transform you. If you commit to the work every day, even when the exercises feel boring or pointless, I am confident you will become empowered, energized, and activated. Elite athletes, special operators, and high achievers around the world have used these same principles with great success. They are time tested, scientifically backed, and foster real world results. They demand discipline, rigor, and fortitude, and I hope our activities and exercises help you find them within.</p>
+
+    <p>I was going to save this parable for a post under the Warrior menu item, but it is so appropriate to the overall ethos of O'Dark Hour, The Crucible Program and The Blink Factor, that I decided to close this introduction with the narrative, claimed by many Eastern cultures as their own. Its origin matters less than its message.</p>
+
+    <div class="card" style="margin-top:30px;padding:36px;">
+      <div class="kicker" style="color:var(--accent);">A Parable</div>
+      <p style="margin-top:16px;">A school of small Koi lived in a calm alcove on the bank of a powerful river. The Jade Emperor, an ascended Master, appeared on a rock before them. He stated that the towering waterfall behind him was a path to a great reward. It was full of treacherous currents, sharp stones, and pounding water, but any Koi who leapt every cliff and crossed the final ridge would become an immortal dragon and soar beyond the clouds.</p>
+      <p>Most of the Koi ignored the challenge and kept circling in the safe calm water of the alcove. A handful accepted the challenge and swam to the base of the falls. The first leaps were manageable, but each was harder than the last, and one by one the Koi were swept away, dashed on rocks, or killed. Only two Koi remained when mocking demons joined forces to strengthen the current and raise the cliffs even higher. The larger and stronger of the Koi leapt but was quickly overcome by the raging waters and swept over the edge.</p>
+      <p>The last Koi looked up at the final cliff and felt heavy and drained. He knew that the physics of the leap, his size against the height of the falls, and the force of the strong downward cascades made it impossible. He thought about giving up. Then something arose within him: "I didn't come this far to end in acquiescence. I will surely die, but I will perish giving my best effort." He swam rapid circles to build momentum, timed a small break in the cascade, and leapt into the crashing waters. The current swept him down. Closing his eyes and refusing to yield, he pictured himself crossing the ridge.</p>
+      <p>Then something shifted. His body felt weightless, as if dissolving into pure energy. He rose higher and crossed the final threshold at the ridgeline, and in a blink he emerged as a magnificent dragon with rainbow scales and powerful wings, soaring into the sky. From the heights of his victorious and rejoicing free flight, he saw the Jade Emperor sitting on a rock by the ridge. The dragon landed beside the ascended Master and thanked him for the miraculous blessing.</p>
+      <p>The Jade Emperor replied that he had given nothing but an impossible challenge. He had no power to turn a Koi into a dragon nor to grant immortality. "The leap was physically impossible, especially for one as usurped and spent as you were. It was your own fierce INTENTION that carried you through it, and your unbridled BELIEF that transformed you as you crossed the threshold. The only question that remains is this: now that you are a powerful and immortal dragon, what challenge will you take on next?" Then he vanished into mist.</p>
+    </div>
+
+    <p>Most people find this story heartwarming. For our team it is humbling, because focused intention and unbridled belief do not simply appear. They must be practiced, and that practice is difficult. Controlling them both is harder still.</p>
+
+    <blockquote>The famed Samurai Master, and author of The Five Rings, Miyamoto Musashi is said to have taught: "There is nothing outside of yourself that can ever enable you to get better, stronger, richer, quicker, or smarter. Everything is within. Seek nothing outside of yourself."</blockquote>
+
+    <p>You've heard the saying "no one is coming." That is wrong. Someone is coming, and it is YOU. We've got some practice to engage in.</p>
+    <p style="margin-top:28px;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--text);font-size:17px;">Now, let's get to work.</p>
+
+    <div style="margin-top:36px;padding-top:24px;border-top:1px solid var(--line);">
+      <div style="font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.06em;">LT</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:4px;">Founder, Lead Curator, Chief Trainer — O'Dark Hour</div>
+    </div>
+  </section>
+
+  <footer style="padding:40px 32px 60px;max-width:1280px;margin:0 auto;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end;">
+    <div>
+      <div style="font-family:'Oswald',sans-serif;font-size:22px;letter-spacing:.1em;">LET'S GET TO WORK.</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:8px;">— The O'Dark Hour Team</div>
+    </div>
+    <div style="color:var(--muted);font-size:12px;">© O'Dark Hour. Updated monthly.</div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3600}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

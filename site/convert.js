@@ -7,6 +7,7 @@ const OUT = __dirname;
 const files = [
   'Main.dc.html', 'ComingSoon.dc.html', 'About.dc.html', 'Team.dc.html',
   'TeamLT.dc.html', 'TeamDrJW.dc.html', 'TeamTD.dc.html', 'TeamPK.dc.html', 'TeamShanks.dc.html', 'TeamB.dc.html', 'TeamZ.dc.html',
+  'LetterLT.dc.html',
   'Warfighter.dc.html', 'Peacemaker.dc.html',
   'CrucibleProtocol.dc.html', 'BoxBreathing.dc.html', 'InductionRelaxation.dc.html', 'ScreeningRoomBuild.dc.html',
   'ExtractionAwaken.dc.html', 'GripStrength.dc.html', 'Partners.dc.html', 'ReadAndWatch.dc.html', 'Links.dc.html'
