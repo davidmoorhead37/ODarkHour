@@ -29,6 +29,7 @@ const pages = [
   { file: 'GripStrength.dc.html', slug: 'grip-strength' },
   { file: 'Partners.dc.html', slug: 'partners' },
   { file: 'ReadAndWatch.dc.html', slug: 'read-watch' },
+  { file: 'FAQ.dc.html', slug: 'faq' },
   { file: 'Links.dc.html', slug: 'links' }
 ];
 
@@ -55,6 +56,7 @@ const linkMap = {
   'GripStrength.dc.html': '/grip-strength/',
   'Partners.dc.html': '/partners/',
   'ReadAndWatch.dc.html': '/read-watch/',
+  'FAQ.dc.html': '/faq/',
   'Links.dc.html': '/links/'
 };
 
@@ -72,6 +74,7 @@ const blobMap = {
   '/_blob/b22b53d1e7b26a409297cbff1e97cde0': '/wp-content/uploads/odarkhour/images/shanks-card.jpg',
   '/_blob/27344382251b2f822d0ed259896cb474': '/wp-content/uploads/odarkhour/images/b-card.jpg',
   '/_blob/35b986c24ef7a2672a55fe8399c39d26': '/wp-content/uploads/odarkhour/images/z-card.jpg',
+  '/_blob/8cf42734691666b24e93b4427e0e59e': '/wp-content/uploads/odarkhour/images/lt-letter-hero.jpg',
   '/_blob/0af0d88ce82ff3f358512993ef10d40f': '/wp-content/uploads/odarkhour/video/odh-knight.mp4',
   '/_blob/848f75022f0a9fa74cc85463a8e805da': '/wp-content/uploads/odarkhour/images/woman-relaxation.png',
   '/_blob/b6f3e3c7f02cd63cf16b78a04f1bc92e': '/wp-content/uploads/odarkhour/video/woman-relaxation.mp4',
@@ -82,7 +85,10 @@ const blobMap = {
   '/_blob/037f678e7508a2c4fde641371d6605fd': '/wp-content/uploads/odarkhour/video/fist-energy.mp4',
   '/_blob/a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4': '/wp-content/uploads/odarkhour/audio/stage-a-c-induction-relaxation.mp3',
   '/_blob/b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5': '/wp-content/uploads/odarkhour/audio/grip-strength-stage-d-g.mp3',
-  '/_blob/c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6': '/wp-content/uploads/odarkhour/audio/grip-strength-stage-h-j.mp3'
+  '/_blob/c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6': '/wp-content/uploads/odarkhour/audio/grip-strength-stage-h-j.mp3',
+  '/_blob/607a87e66fe410fd0a76d042b1058f54': '/wp-content/uploads/odarkhour/audio/induction-relaxation-stage-a-c-v2.mp3',
+  '/_blob/02c6e4ec58915561b6fa4ce01b0c096b': '/wp-content/uploads/odarkhour/audio/grip-strength-stage-d-g-v2.mp3',
+  '/_blob/e91894973aa41fb8975c6b5b8cd3078c': '/wp-content/uploads/odarkhour/audio/grip-strength-stage-h-j-v2.mp3'
 };
 
 const manifest = [];

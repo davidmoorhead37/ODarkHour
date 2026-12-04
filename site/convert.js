@@ -10,7 +10,7 @@ const files = [
   'LetterLT.dc.html',
   'Warfighter.dc.html', 'Peacemaker.dc.html',
   'CrucibleProtocol.dc.html', 'BoxBreathing.dc.html', 'InductionRelaxation.dc.html', 'ScreeningRoomBuild.dc.html',
-  'ExtractionAwaken.dc.html', 'GripStrength.dc.html', 'Partners.dc.html', 'ReadAndWatch.dc.html', 'Links.dc.html'
+  'ExtractionAwaken.dc.html', 'GripStrength.dc.html', 'Partners.dc.html', 'ReadAndWatch.dc.html', 'FAQ.dc.html', 'Links.dc.html'
 ];
 
 const blobMap = {
@@ -26,6 +26,7 @@ const blobMap = {
   '/_blob/b22b53d1e7b26a409297cbff1e97cde0': 'images/shanks-card.jpg',
   '/_blob/27344382251b2f822d0ed259896cb474': 'images/b-card.jpg',
   '/_blob/35b986c24ef7a2672a55fe8399c39d26': 'images/z-card.jpg',
+  '/_blob/8cf42734691666b24e93b4427e0e59e': 'images/lt-letter-hero.jpg',
   '/_blob/0af0d88ce82ff3f358512993ef10d40f': 'video/odh-knight.mp4',
   '/_blob/848f75022f0a9fa74cc85463a8e805da': 'images/woman-relaxation.png',
   '/_blob/b6f3e3c7f02cd63cf16b78a04f1bc92e': 'video/woman-relaxation.mp4',
@@ -36,7 +37,10 @@ const blobMap = {
   '/_blob/037f678e7508a2c4fde641371d6605fd': 'video/fist-energy.mp4',
   '/_blob/a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4': 'audio/stage-a-c-induction-relaxation.mp3',
   '/_blob/b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5': 'audio/grip-strength-stage-d-g.mp3',
-  '/_blob/c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6': 'audio/grip-strength-stage-h-j.mp3'
+  '/_blob/c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6': 'audio/grip-strength-stage-h-j.mp3',
+  '/_blob/607a87e66fe410fd0a76d042b1058f54': 'audio/induction-relaxation-stage-a-c-v2.mp3',
+  '/_blob/02c6e4ec58915561b6fa4ce01b0c096b': 'audio/grip-strength-stage-d-g-v2.mp3',
+  '/_blob/e91894973aa41fb8975c6b5b8cd3078c': 'audio/grip-strength-stage-h-j-v2.mp3'
 };
 
 for (const file of files) {

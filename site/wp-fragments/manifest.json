@@ -110,6 +110,11 @@
     "file": "read-watch.html"
   },
   {
+    "slug": "faq",
+    "title": "O'Dark Hour — FAQ",
+    "file": "faq.html"
+  },
+  {
     "slug": "links",
     "title": "O'Dark Hour — Links",
     "file": "links.html"
