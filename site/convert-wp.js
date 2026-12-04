@@ -82,7 +82,10 @@ const blobMap = {
   '/_blob/037f678e7508a2c4fde641371d6605fd': '/wp-content/uploads/odarkhour/video/fist-energy.mp4',
   '/_blob/a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4': '/wp-content/uploads/odarkhour/audio/stage-a-c-induction-relaxation.mp3',
   '/_blob/b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5': '/wp-content/uploads/odarkhour/audio/grip-strength-stage-d-g.mp3',
-  '/_blob/c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6': '/wp-content/uploads/odarkhour/audio/grip-strength-stage-h-j.mp3'
+  '/_blob/c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6': '/wp-content/uploads/odarkhour/audio/grip-strength-stage-h-j.mp3',
+  '/_blob/607a87e66fe410fd0a76d042b1058f54': '/wp-content/uploads/odarkhour/audio/induction-relaxation-stage-a-c-v2.mp3',
+  '/_blob/02c6e4ec58915561b6fa4ce01b0c096b': '/wp-content/uploads/odarkhour/audio/grip-strength-stage-d-g-v2.mp3',
+  '/_blob/e91894973aa41fb8975c6b5b8cd3078c': '/wp-content/uploads/odarkhour/audio/grip-strength-stage-h-j-v2.mp3'
 };
 
 const manifest = [];
